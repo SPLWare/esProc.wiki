@@ -82,11 +82,3 @@ Each Excel parsing code changed from 100 lines to 3 lines
 **Reducing maintenance cost**<br/>
 In addition to the short code and easy maintenance, script hot deployment takes effect immediately after modification
 ![img](http://www.raqsoft.com/wp-content/themes/raqsoft2017-en/images/agile-computing/agile-computing-10-2.png)
-
-# Now take a deep dive into esProc！
-### [Basic Uses](https://github.com/hoocx1/demo/wiki/Basic-Uses)
-### [Cluster Computing](https://github.com/hoocx1/demo/wiki/Cluster-Computing)
-### [External Library Guide](https://github.com/hoocx1/demo/wiki/External-Library-Guide)
-### [esProc JDBC](https://github.com/hoocx1/demo/wiki/esProc-JDBC)
-### [Function assist editor](https://github.com/hoocx1/demo/wiki/Function-assist-editor)
-### [Heterogeneous Data Sources](https://github.com/hoocx1/demo/wiki/Heterogeneous-Data-Sources)
