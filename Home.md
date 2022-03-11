@@ -120,7 +120,7 @@ SPL assists RDB calculation and improves RDB capability.
 
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/11-1.png)
 
-### Replace stored procedure
+<font size="5">Replace stored procedure</font><br/>
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/11-2.png)
 **Purpose of stored procedure**
 - Data preparation
