@@ -38,7 +38,7 @@ SQL has certain computing power, but it is not available in many scenarios, so y
 - Post calculation of Salesforce, Post calculation of SAP
 - Post calculation of various data sources: HBase,Cassandra,Redis,ElasticSearch,Kafka,…
 
-### Calculation on files
+<font size="5">Calculation on files</font><br/>
 You can calculate files through SPL native syntax, and support SQL file query, which is simple and convenient.
 
 - Two file calculation methods are provided
@@ -46,7 +46,7 @@ You can calculate files through SPL native syntax, and support SQL file query, w
 
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/5-1.png)
 
-### MongoDB calculation
+<font size="5">MongoDB calculation</font><br/>
 SPL can enhance mongoDB's computing power and simplify the computing process.
 
 - Make mongoDB equal to or stronger than the computing power of RDB
@@ -54,7 +54,7 @@ SPL can enhance mongoDB's computing power and simplify the computing process.
 
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/5-2.png)
 
-### Diverse data source calculation
+<font size="5">Diverse data source calculation</font><br/>
 SPL provides the computing power independent of the database to complete the post calculation of various data sources.
 
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/5-3.png)
@@ -72,8 +72,8 @@ SQL is difficult to deal with complex sets and ordered operations, and it is oft
 - Text and date time operation
 - …
 
-### SQL vs SPL
-#### Set-orientation
+<font size="5">SQL vs SPL</font><br/>
+<font size="4">Set-orientation</font><br/>
 **SQL is incompletely set-oriented**
 - Cannot describe a set of sets
 - Field value can no longer be a set
@@ -83,7 +83,7 @@ SQL is difficult to deal with complex sets and ordered operations, and it is oft
 - Support lambda syntax
 - Support dynamic data structure
 
-#### Support lambda syntax
+<font size="4">Support lambda syntax</font><br/>
 **SQL lacks discreteness**
 - No natural sequence number, it is troublesome to refer to the specified set member
 - Only have a table with single record, do not have separate record
@@ -92,7 +92,7 @@ SQL is difficult to deal with complex sets and ordered operations, and it is oft
 - Set members can exist outside the set
 - Convenient for separate reference
 
-#### Completely set-oriented
+<font size="4">Completely set-oriented</font><br/>
 **SPL set-orientation supported by discreteness
 Complete set-orientation requires the support of discreteness**
 - Allow separate members to form a new set
@@ -112,7 +112,7 @@ The computing power of the database is closed and cannot process data outside th
 - Implement microservices, occupy less resources and support hot switching
 - …
 
-### Assist RDB
+<font size="5">Assist RDB</font><br/>
 SPL assists RDB calculation and improves RDB capability.
 - SQL migration transforms standard SQL into various database "dialects“
 - Fetching data in parallel improves performance
@@ -131,17 +131,17 @@ SPL assists RDB calculation and improves RDB capability.
 - Low safety
 - Poor portability
 
-### Database decoupling
+<font size="5">Database decoupling</font><br/>
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/11-3.png)
 - Put stored procedures and intermediate tables in the application
 - The database only undertakes storage and a small amount of (general) calculation
 -Application and database are decoupled, easy to maintain and expand
 
-### Cross database cluster
+<font size="5">Cross database cluster</font><br/>
 Multi database cluster computing is realized with the cross database and parallel ability of SPL.
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/12-1.png)
 
-### T+0 query
+<font size="5">T+0 query</font><br/>
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/12-2.png)
 **T+0 problems**
 - Transaction consistency requirements
@@ -151,7 +151,7 @@ Multi database cluster computing is realized with the cross database and paralle
 **Parallel cross-database computing to implement T+0**
 - Historical data can also be saved as files
 
-### ETL
+<font size="5">ETL</font><br/>
 Traditional ETL often starts with L and then ET, which is time-consuming and laborious; The real ETL process can be realized through SPL.
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/13-1.png)
 
@@ -161,7 +161,7 @@ Traditional ETL often starts with L and then ET, which is time-consuming and lab
 - Simple and flexible implementation
 - Allow multi-source mixed processing
 
-### Assist Microservice
+<font size="5">Assist Microservice</font><br/>
 The data processing of microservices often depends on Java hard coding, and it is difficult to implement complex computing. The combination of SPL and microservice framework to implement data processing is more concise and efficient than other development languages.
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/13-2.png)
 
@@ -178,25 +178,25 @@ The data processing of microservices often depends on Java hard coding, and it i
 - **Multidimensional analysis：** pre summary and time period pre summary, alignment sequence, tag bit dimension
 - **Distributed：** free computing and data distribution, cluster multi-zone composite table, cluster dimension table, redundant fault tolerance, spare tire fault tolerance, Fork-Reduce, multi job load balancing
 
-### Decisive factors of computing performance
+<font size="5">Decisive factors of computing performance</font><br/>
 - Computing efficiency depends on both hardware and software.
 - Software performance is algorithm efficiency.
 - Algorithm efficiency is determined by algorithm design and algorithm implementation.
 - It is futile to only think of a good algorithm but unable to implement it.
 - The lack of high-performance programming language will limit the implementation of good algorithms.
 
-### Structured data is the focus
+<font size="5">Structured data is the focus</font><br/>
 - At present, data calculation is still based on structured data generated by business system.
 - The industry mainly relies on large memory and large cluster to improve the performance of structured data computing.
 - The essence of large memory and large cluster is to improve the hardware capability vertically or horizontally.
 - The software core still uses SQL based relational algebra system.
 - SQL is too rough to implement many high-performance algorithms.
 
-### Why can't the database run fast?
+<font size="5">Why can't the database run fast?</font><br/>
 - The reason why SQL is difficult to implement efficient algorithms is its theoretical system (relational algebra).
 - The defects in theory are difficult to be made up by engineering.
 
-### SPL high performance algorithms and storage schemes
+<font size="5">SPL high performance algorithms and storage schemes</font><br/>
 **In-memory search**
 - Binary search
 - Sequence number positioning
@@ -273,7 +273,7 @@ The data processing of microservices often depends on Java hard coding, and it i
 - spare tire fault tolerance
 - multi job load balancing
 
-### SPL performance
+<font size="5">SPL performance</font><br/>
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/19-1.png)
 
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/19-2.png)
@@ -282,7 +282,7 @@ The data processing of microservices often depends on Java hard coding, and it i
 
 In the same hardware environment, SPL performance is much better than Oracle; Even SPL using low-end chips can surpass Oracle with high-end chips.
 
-### 【Application case】 Mobile Banking: optimization of large concurrent associated query of current details
+<font size="5">【Application case】 Mobile Banking: optimization of large concurrent associated query of current details</font><br/>
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/20.png)
 
 **Concurrent access is huge**
@@ -297,7 +297,7 @@ The association between details and organization dimension tables cannot be real
 
 For dimension table data adjustment, the wide table data should be fully updated
 
-### 【Application case】 User portrait: intersection of customer groups, acceleration of real-time calculation
+<font size="5">【Application case】 User portrait: intersection of customer groups, acceleration of real-time calculation</font><br/>
 ![img](http://www.scudata.com/wp-content/themes/scudata-en/images/home/21.png)
 
 **Huge amount of data**
@@ -328,7 +328,7 @@ Three ways of analyzing and processing Excel:
 
 **【Conclusion】** Programming is the most effective way to deal with structured data.But programming languages such as Python are not easy to use.
 
-### SPL provides Excel-oriented set operations
+<font size="5">SPL provides Excel-oriented set operations</font><br/>
 **Cell value and summary value calculation**
 - Calculate using adjacent rows and intervals
 - Accumulation that may terminates early
@@ -495,5 +495,3 @@ The cluster does not have a permanent central master node. Programmers use code 
 
 Whether to allocate tasks is determined according to the idle degree (number of threads) of each node to achieve an effective balance between burden and resources.
 
-# Now take a deep dive into esProc！
-### [Basic Uses](https://github.com/SPLWare/esProc/wiki/Basic-Uses)
