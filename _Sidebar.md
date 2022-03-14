@@ -1,0 +1,4 @@
+- [Learn performance optimization skills from TPCH tests](http://c.raqsoft.com/article/1571109279870)
+- [Ordered storage of SPL](http://c.raqsoft.com/article/1645175380545)
+- [The impasse of SQL performance optimizing](http://c.raqsoft.com/article/1640596372891)
+- [The Open-source SPL Redefines OLAP Server](http://c.raqsoft.com/article/1641288859359)
