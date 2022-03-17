@@ -19,8 +19,8 @@ esProc, by default, supports a variety of external libraries. They are AlicloudC
 ### SPL: Access MongoDB
 [SPL: Access MongoDB](http://c.raqsoft.com/article/1640598186215)
 
-### SPL: Access Redis
-[SPL: Access Redis](http://c.raqsoft.com/article/1646185483686)
-
 ### SPL: Access Kafka
 [SPL: Access Kafka](http://c.raqsoft.com/article/1647396665353)
+
+### SPL: Access Redis
+[SPL: Access Redis](http://c.raqsoft.com/article/1646185483686)
