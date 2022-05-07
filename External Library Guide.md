@@ -7,6 +7,9 @@ esProc, by default, supports a variety of external libraries. They are AlicloudC
 ### SPL: Access Cassandra
 [SPL: Access Cassandra](http://c.raqsoft.com/article/1646984288893)
 
+### SPL: Access Elasticsearch
+[SPL: Access Elasticsearch](http://c.raqsoft.com/article/1649747045064)
+
 ### SPL: Access FTP
 [SPL: Access FTP](http://c.raqsoft.com/article/1646635579401)
 
@@ -15,6 +18,9 @@ esProc, by default, supports a variety of external libraries. They are AlicloudC
 
 ### SPL: Access HDFS
 [SPL: Access HDFS](http://c.raqsoft.com/article/1639706715228)
+
+### SPL: Access InfluxDB
+[SPL: Access InfluxDB](http://c.raqsoft.com/article/1649325087732)
 
 ### SPL: Access MongoDB
 [SPL: Access MongoDB](http://c.raqsoft.com/article/1640598186215)
