@@ -52,7 +52,7 @@ With the assistance of esProc SPL, files are given computing ability, thereby im
 
 esProc is a computing engine specifically for structured data, and has the same complete computing ability as database. Unlike database, however, esProc calculates directly based on files, supports many file formats, such as CSV, Excel and JSON, and offers a proprietary high-performance file format. Besides, esProc has good openness, it supports not only file-type data sources but multiple other types of data sources (RDB/NoSQL/RESTful), and meanwhile, it has the cross-source mixed computing ability.
 
-<h3>**File computing**</h3>
+<h3>File computing</h3>
 As we’ve mentioned above, storing the data in files can reduce cost, make it more flexible in use and easier in management. Moreover, writing/reading data directly on files (system) can get much higher efficiency than database. By calculating directly on files, esProc can implement all functionalities (storage + computation) of a data warehouse.
 
 However, the direct use of open file formats, such as text, is still inefficient. To solve this problem, esProc designs a proprietary binary file format, and offers many mechanisms to fully ensure computing performance, such as compression, columnar storage, ordering, and parallel segmentation.
@@ -64,7 +64,7 @@ Based on the high-performance file storage, esProc also designs many high-perfor
 <p><em>This figure shows part of SPL high-performance algorithms</em></p>
 High-performance file storage as well as the high-performance algorithms give esProc the ability to improve the performance by order of magnitude. For example, in an e-commerce funnel analysis scenario for calculating user churn rate, the user did not get result after **3 minutes** running on Snowflake's Medium server (equivalent to 4*8=32 cores), while the user ran the SPL code on a 12-core, 1.7G low-end server and got the result in less than **10 seconds**. Another example, in a computing scenario of NAOC on clustering the celestial bodies, esProc's performance is **2000 times** faster than other implementation way (distributed database).
 
-<h3>**Cross-source computing**</h3>
+<h3>Cross-source computing</h3>
 Due to its good openness, esProc **naturally supports cross-source computing**.
 
 <img alt=".." src="http://img.raqsoft.com.cn/docx/1680225450725100.png">

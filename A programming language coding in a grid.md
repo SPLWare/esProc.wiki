@@ -184,7 +184,7 @@ There is a set in which a company's sales from January to December are stored. B
 | --- | --- | 
 | 1	| =[820,459,636,639,873,839,139,334,242,145,603,932]| 
 | 2	| =A1.select(#%2==0)| 
-| 3	| =A1.(if(#>1,~-~[-1],0))| 
+| 3	| =A1.(if(#>1,\~-\~[-1],0))| 
 
 A2: filter out the data of even-numbered months; A3: calculate the growth value of monthly sales.
 

@@ -18,7 +18,7 @@ What makes SPL interesting is its unique grid-style programming, syntax feature,
 
 Unlike the text-style code that almost all programming languages adopt, SPL code is written in a grid. The IDE of SPL is as follows:
 
-<img alt=".." src="http://img.raqsoft.com.cn/docx/1683055006185100.png">
+<img alt=".." src="https://i0.wp.com/img.raqsoft.com.cn/docx/1683055006185100.png">
 
 That the grid-style code differs from text-style code is mainly reflected in three aspects. First, there is **no need to define variables** when coding in SPL. By referencing the name of previous cells (such as A1) directly in subsequent steps, we can get the calculation result. In this way, racking our brains to name variables is avoided. Of course, SPL also supports defining variables; Second, the grid-style** code looks very neat**. Even if the code in a cell is very long, it will occupy one cell only and will not affect the structure of whole code, thus making code reading more conveniently. Third, the IDE of SPL provides **multiple debugging ways**, such as run, debug, run to cursor. Moreover, on the right side of the IDE, there is a **result panel**, which can display the calculation result of each cell in real time. Viewing the result of each step in real time further improves the convenience of debugging.
 
