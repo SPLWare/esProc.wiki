@@ -625,11 +625,3 @@ With the support of high computing ability, esProc SPL can achieve business goal
 
 When these advantages are reflected in the cost, the development, hardware, O&M costs can be reduced by X times.
 
-
----
-
-## SPL Resource
-
-- [SPL Official Website](http://www.scudata.com)  
-- [SPL Source Code](https://github.com/SPLWare/esProc)  
-- [Download esProc SPL]( http://c.raqsoft.com/article/159581775626)
