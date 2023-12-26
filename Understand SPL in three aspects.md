@@ -84,11 +84,11 @@ In addition, SPL has a new understanding on **aggregation operation**. In additi
 
 In fact, many of SPL's features are built on the deep understanding of structured data processing. Specifically, the **discreteness** allows the records that make up a data table to exist dissociatively, and compute them repeatedly; the **universal set** supports the set composed of any data, and participating in computation; the **join operation** distinguishes three different types of joins, allowing us to choose a join operation according to actual situation; the feature of supporting **cursor** enables SPL to have the ability to process big data... By means of these features, it will be easier and more efficient for us to process data.
 
-For more information, refer to: <a href="http://c.raqsoft.com/article/1681713093064" rel="nofollow" target="_blank">A programming language coding in a grid</a>
+For more information, refer to: <a href="https://c.scudata.com/article/1681713093064" rel="nofollow" target="_blank">A programming language coding in a grid</a>
 
 ## Powerful middleware
 
-The concept of middleware is familiar to us, and SPL can be used as middleware specifically for data computing (<a href="http://c.raqsoft.com/article/1654672374108" rel="nofollow" target="_blank">DCM: A New Member of Middleware Family</a>).
+The concept of middleware is familiar to us, and SPL can be used as middleware specifically for data computing (<a href="https://c.scudata.com/article/1654672374108" rel="nofollow" target="_blank">DCM: A New Member of Middleware Family</a>).
 
 <img alt=".." src="http://img.raqsoft.com.cn/docx/1683055005621100.png">
 
@@ -124,7 +124,7 @@ Since the data processing logic in application can be implemented only through c
 
 With the help of SPL's features like agile computing, easy integration and hot swap, replacing Java with SPL in applications to implement data processing logic can effectively solve the above problems. In this way, the development efficiency is improved, and the application framework is optimized, and thus achieving the decoupling of computing module. Moreover, SPL supports hot deployment.
 
-For more information, visit: <a href="http://c.raqsoft.com/article/1642764366712" rel="nofollow" target="_blank">SPL: The Open-source Java Library to Process Structured Data</a>
+For more information, visit: <a href="https://c.scudata.com/article/1642764366712" rel="nofollow" target="_blank">SPL: The Open-source Java Library to Process Structured Data</a>
 
 ### Computation of diverse data sources
 
@@ -132,7 +132,7 @@ Diverse data sources are characteristic of modern applications. If these data so
 
 By means of SPL’s mixed computing ability on diverse data sources, we can perform mixed computing directly on data from RDB, text file, Excel, JSON, XML, NoSQL or data from network. Therefore, the real-timeness of both the data and the computation is ensured, and the advantage of every data source is leveraged.
 
-For more information, visit: <a href="http://c.raqsoft.com/article/1647502473041" rel="nofollow" target="_blank">Which Tool Is Ideal for Diverse Source Mixed Computations</a>
+For more information, visit: <a href="https://c.scudata.com/article/1647502473041" rel="nofollow" target="_blank">Which Tool Is Ideal for Diverse Source Mixed Computations</a>
 
 ### Microservice implementation
 
@@ -140,7 +140,7 @@ Currently, the implementation of microservice still depends heavily on Java and 
 
 By embedding the integrable SPL in each stage of microservice implementation to perform data collection &amp; organization, data processing and front-end data computing, and utilizing SPL’s open computing system, each data source’s advantage can be brought into full play, and the flexibility is enhanced. The problems such as multi-source data processing, real-time computing, and hot deployment can all be easily solved.
 
-For more information, visit: <a href="http://c.raqsoft.com/article/1645175755365" rel="nofollow" target="_blank">Open-source SPL Makes Microservices More "Micro"</a>
+For more information, visit: <a href="https://c.scudata.com/article/1645175755365" rel="nofollow" target="_blank">Open-source SPL Makes Microservices More "Micro"</a>
 
 ### Replacement of stored procedure
 
@@ -148,7 +148,7 @@ Stored procedure was often used to implement complex calculations or organize da
 
 With SPL, we can place the stored procedure in the application to create a stored procedure outside the database, and the database is mainly used for storage. Separating stored procedure from the database eliminates various stored procedure related problems.
 
-For more information, visit: <a href="http://c.raqsoft.com/article/1646637335078" rel="nofollow" target="_blank">Goodbye, Stored Procedures - the Love/Hate Thing</a>
+For more information, visit: <a href="https://c.scudata.com/article/1646637335078" rel="nofollow" target="_blank">Goodbye, Stored Procedures - the Love/Hate Thing</a>
 
 ### Data preparation for reporting &amp; BI
 
@@ -156,7 +156,7 @@ Preparing data source for report development is an important task of SPL as a co
 
 After instrumentalizing the data preparation of report development under the help of SPL, together with the reporting tools, we can adapt quickly to the changing reporting requirements, and handle endless report development tasks at lower cost.
 
-For more information, visit: <a href="http://c.raqsoft.com/article/1642764157224" rel="nofollow" target="_blank">The Open-source SPL Optimizes Report Application and Handles Endless Report Development Needs</a>
+For more information, visit: <a href="https://c.scudata.com/article/1642764157224" rel="nofollow" target="_blank">The Open-source SPL Optimizes Report Application and Handles Endless Report Development Needs</a>
 
 ### T+0 queries
 
@@ -164,7 +164,7 @@ When data accumulates to a relatively large size, querying on production databas
 
 SPL can solve all those problems. With independent and all-around computing ability, it can retrieve data from different databases respectively and thus handle scenarios involving different types of data sources well. With SPL, we can select the best place where the computation will be handled, the SPL or the database, according to the database’s resource load. This is flexible. In the aspect of logic implementation, SPL’ agile computing ability can streamline complex computing procedures for T+0 queries and increase development efficiency.
 
-For more information, refer to: <a href="http://c.raqsoft.com/article/1651906058277" rel="nofollow" target="_blank">Create Easy and Efficient T+0 Queries with Open-source SPL</a>
+For more information, refer to: <a href="https://c.scudata.com/article/1651906058277" rel="nofollow" target="_blank">Create Easy and Efficient T+0 Queries with Open-source SPL</a>
 
 ## Efficient data warehouse
 
@@ -303,7 +303,7 @@ In contrast, SPL has **no metadata**. The data is directly **stored in files**, 
 
 In addition, the **cost of file storage is lower**. In AP computing scenario, users can flexibly design a space-time trade-off scheme, which is nothing but storing a few more files. Even if the number of redundant files reaches over ten thousand (it is easy for contemporary file systems to handle data of such a scale), there isn’t any burden. Also, it is simple to manage data files by category under the file system’s tree structure. And **the cost of operations and maintenance is lower**.
 
-For more information, visit: <a href="http://c.raqsoft.com/article/1680225511608" rel="nofollow" target="_blank">Data warehouse running on file system</a>
+For more information, visit: <a href="https://c.scudata.com/article/1680225511608" rel="nofollow" target="_blank">Data warehouse running on file system</a>
 
 ### Openness
 
@@ -313,11 +313,11 @@ Today, however, data fed to applications come from a much wider range of sources
 
 SPL has stronger openness. Any accessible data can be computed. The only difference is that data sources have different access performance. In SPL, there are specialized high-performance file storage formats. Logically, there isn’t any difference between data stored in these formats and data retrieved from a text file or from RESTful. Even data coming from a SQL database can be handled in the same way. These are manifestations of **open computing ability**. Since open computing ability eliminates the limit of “city wall”, higher computing efficiency is obtained, and the building of Lakehouse is more convenient.
 
-For more information, visit: <a href="http://c.raqsoft.com/article/1667439960234" rel="nofollow" target="_blank">The current Lakehouse is like a false proposition</a>
+For more information, visit: <a href="https://c.scudata.com/article/1667439960234" rel="nofollow" target="_blank">The current Lakehouse is like a false proposition</a>
 
 Furthermore, the openness of SPL is also reflected in the utilization of real-time data. The ETL process accompanying the loading of business data into database will result in a decrease in data real-timeness. Since SPL supports mixed computing of different type of data sources, it is more convenient to implement T+0 queries. Specifically, querying cold data based on the data warehouse, and querying hot data based on the production database (the amount of hot data is small, and querying it will not cause too much burden), and depending on SPL’s cold and hot data mixed computing ability, T+0 queries can be implemented. With this ability, users can build HTAP without changing the existing production database.
 
-For more information, visit: <a href="http://c.raqsoft.com/article/1666750912264" rel="nofollow" target="_blank">HTAP database cannot handle HTAP requirements</a>
+For more information, visit: <a href="https://c.scudata.com/article/1666750912264" rel="nofollow" target="_blank">HTAP database cannot handle HTAP requirements</a>
 
 ## Summary
 

@@ -326,7 +326,7 @@ Compared with SPL, SQL does not have explicit set data type, and cannot return t
 
 From the above two examples, we can see the advantages of SPL in **ordered** and **grouping** computations. In fact, many of SPL's features are built on the deep understanding of structured data processing. Specifically, the **discreteness** allows us to separate the records that from the data table and compute them independently and repeatedly; the **universal set** supports the set composed of any data, and participating in computation; the **join operation** distinguishes three different types of joins, allowing us to choose a join operation according to actual situation; the feature of supporting **cursor** enables SPL to have the ability to process big data... By means of these features, it will be easier and more efficient for us to process data.
 
-For more information, refer to: [SPL Operations for Beginners](http://c.raqsoft.com/article/1668134856969)
+For more information, refer to: [SPL Operations for Beginners](https://c.scudata.com/article/1668134856969)
 
 ## Unexpectedly, SPL can also serve as a data warehouse
 
