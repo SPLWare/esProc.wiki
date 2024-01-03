@@ -1,1 +1,0 @@
-**SPL Resource：** [SPL Official Website](http://www.scudata.com)  |  [SPL Blog](https://blog.scudata.com)  |  [Download esProc SPL]( http://c.raqsoft.com/article/159581775626)  |  [SPL Source Code](https://github.com/SPLWare/esProc)
