@@ -176,7 +176,7 @@ But in this way, when doing real-time whole-data statistics, cross database calc
 
 | 	| A	| B| 
 | --- |  --- |  --- | 
-| 1	| =[[connect@l(\"oracle\"),\"ORACLE\"],[connect@l(\"hive\"),\"HIVE\"]]||  
+| 1	| =\[\[connect@l(\"oracle\"),\"ORACLE\"\],\[connect@l(\"hive\"),\"HIVE\"\]\]||  
 | 2	| =SQL=\"select month(orderdate) ordermonth,sellerid,sum(amount) samount,count(amount) camount from sales group by month(orderdate),sellerid\"||  
 | 3	| fork A1	| =SQL.sqltranslate(A3(2))| 
 | 4	| | =A3(1).query(B3)| 
