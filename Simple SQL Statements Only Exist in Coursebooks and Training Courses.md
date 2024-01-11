@@ -23,7 +23,9 @@ T is a simplified sales performance table. It has three fields: sales (seller), 
 The task is simple and we can design the computing process in a natural way:
 
 1．Sort records of the table by AC’s amount and get the top 10;
+
 2．Sort records of the table by TV’s amount and get the top 10;
+
 3．Perform intersection on the two result sets to get what we want.
 
 ---
@@ -43,7 +45,9 @@ The statement is not very short but is logically clear.
 Now we make the task a little more complicated: find the sales whose amounts of all products rank in top10. According to logic in the previous task, we can code the computing process as follows:
 
 1\. List all products;
+
 2\. Find sales whose amounts rank in top 10 for each product and save them separately;
+
 3\. Get intersection of the top10 sets.
 
 Unfortunately, the CTE syntax only supports expressing a definite number of intermediate results. For this task, we do not know the total number of products in advance, that is, the number of WITH clauses is indefinite. So, we are unable to code the current logic with CTE.
@@ -51,6 +55,7 @@ Unfortunately, the CTE syntax only supports expressing a definite number of inte
 Well, let’s switch to a different logic:
 
 1．Group records of the table by product, sort each group, and get top10 in each group;
+
 2．Get intersection of these top10 sets.
 
 To achieve this, we need to save the grouping result obtained in step 1. The intermediate result is a table, where there is a field for storing the top10 sales in the corresponding group members. This means that its values are sets. SQL lacks the set data type and still cannot code the logic.

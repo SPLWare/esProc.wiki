@@ -32,7 +32,7 @@ SQL doesn't have such a matter, interpretive languages can dynamically decide ho
 
 ---
 
-This matter is not over yet, sorting may also be targeted at a calculation formula, such as "ORDER BY price*quantity" in SQL. This "price*quantity" is not calculated before executing this SQL statement, but rather when traversing the set members. Essentially, "price*quantity" is a function that takes the current set members as parameter, which is equivalent to using a function defined by an expression as a parameter for sorting operation.
+This matter is not over yet, sorting may also be targeted at a calculation formula, such as "ORDER BY price\*quantity" in SQL. This "price\*quantity" is not calculated before executing this SQL statement, but rather when traversing the set members. Essentially, "price\*quantity" is a function that takes the current set members as parameter, which is equivalent to using a function defined by an expression as a parameter for sorting operation.
 
 In Java, if an expression is written as a parameter to a function, it will be calculated before the call, rather than being calculated separately for set members. Java certainly allows passing a function as a parameter to another function, but the writing method is much more complicated and requires defining a function beforehand.
 
@@ -50,7 +50,7 @@ Moreover, structured data is not simply a single value, but records with fields.
 
 When referencing record fields in SQL expression parameters, in most cases, the field name can be used directly without specifying the table in which the field is located. Only when there are multiple fields with the same name, the table name (or table alias) needs to be prefixed to distinguish them.
 
-The Lambda syntax of Java does not naturally know how to recognize records. To it, it is just a parameter, and to retrieve the field of a record (i.e., member of a class) needs to use the dot operator. If the parameter name representing the current member is "it", it needs to be written in the verbose form of "it.price*it.quantity".
+The Lambda syntax of Java does not naturally know how to recognize records. To it, it is just a parameter, and to retrieve the field of a record (i.e., member of a class) needs to use the dot operator. If the parameter name representing the current member is "it", it needs to be written in the verbose form of "it.price\*it.quantity".
 
 Only with a syntax mechanism for directly referencing fields can it be considered a professional language for structured data computation.
 
