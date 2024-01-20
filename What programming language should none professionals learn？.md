@@ -70,7 +70,7 @@ After all the talk, isn't there no suitable language to learn?
 
 Yes, if you look at these mainstream programming languages, there really isn't. Either you cannot master it, or learning it won't be of much use.
 
-Because of this, although programming concepts have been hyped up, none professionals have never been able to use them, constantly asking what to learn. No matter how many training classes there are, it's useless. The training classes don't have the ability to improve or invent programming languages. This is essentially a matter of not having rice, not a matter of how to cook.
+Because of this, although programming concepts have been hyped up, none professionals have never been able to use them, constantly asking what to learn. No matter how many training classes there are, it's useless. The training classes don't have the ability to improve or invent programming languages. This is essentially a matter of not having eggs, not a matter of how to make an omelet.
 
 ---
 
