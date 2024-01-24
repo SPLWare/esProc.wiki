@@ -9,10 +9,14 @@ Text is the most common file format. It is widely used because it is universally
 Text characters cannot participate in computations directly. They need to be first converted into memory data types, such as integer, real number, date and string, for further processing. But text parsing is very complicated.
 
 Suppose we want to convert the text “12345” into in-memory integer 12345, and here is the process:
-1) First, set the result’s initial value as 0;
-2) Split character “1” from the text and parse it into numeric value 1, then multiply initial value 0 by 10 and plus the number 1 to get numeric value 1;
-3) Split character 2 and parse it into numeric value 2, then multiply the newly-obtained numeric value 1 by 10 and plus value 2 to get numeric value 12;
- ...
+
+1\) First, set the result’s initial value as 0;
+
+2\) Split character “1” from the text and parse it into numeric value 1, then multiply initial value 0 by 10 and plus the number 1 to get numeric value 1;
+
+3\) Split character 2 and parse it into numeric value 2, then multiply the newly-obtained numeric value 1 by 10 and plus value 2 to get numeric value 12;
+
+...
 
 ---
 
