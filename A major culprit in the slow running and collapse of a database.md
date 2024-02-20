@@ -62,7 +62,7 @@ SELECT s.devicetype AS devicetype,
 		/ COUNT(DISTINCT CASE WHEN funnel_conversions.step1 IS NOT NULL THEN funnel_conversions.step1_userid  ELSE NULL END) AS step3_rate
 FROM (
 	SELECT e1.step1_time AS step1_time, e1.userid AS userid, e1.userid AS step1_userid, e2.userid AS step2_userid,e3.userid AS step3_userid,
-		e1.sessionid AS step1_sessionid, step1, step2, tep3
+		e1.sessionid AS step1_sessionid, step1, step2, step3
 	FROM e1	LEFT JOIN e2 ON e1.userid=e2.userid LEFT JOIN e3 ON e2.userid=e3.userid) funnel_conversions
 LEFT JOIN sessions s ON funnel_conversions.step1_sessionid = s.id 
 GROUP BY s.devicetype
