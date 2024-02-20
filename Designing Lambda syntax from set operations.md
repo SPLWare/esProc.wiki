@@ -36,7 +36,7 @@ When discussing the set-oriented features, we also mentioned that Lambda syntax 
 
 SQL sacrifices the expressive power of sets and simplifies syntax. However, for SPL that can support the composition of a set by generic members, the ~ notation is necessary.
 
-At the same time, when used for structured data calculation, the writing method of SQL that can directly reference fields also needs to be supported for convenience. When calculating sales amounts, written as "\~.price*\~.quanity" is obviously not as simple and intuitive as writing "price*quantity". SPL also provides such support, which is the 2nd rule of Lambda syntax, i.e., when dealing with structured data, fields can be directly referenced.
+At the same time, when used for structured data calculation, the writing method of SQL that can directly reference fields also needs to be supported for convenience. When calculating sales amounts, written as "\~.price*\~.quantity" is obviously not as simple and intuitive as writing "price*quantity". SPL also provides such support, which is the 2nd rule of Lambda syntax, i.e., when dealing with structured data, fields can be directly referenced.
 
 ---
 
