@@ -132,7 +132,7 @@ In addition to its architectural advantages, the biggest advantage of SSC lies i
 
 Not only is the code simple, but the computational efficiency of SPL is also higher. In a large number of practical cases, the computational efficiency of SPL often exceeds SQL by several to hundreds of times. High performance means lower hardware costs.
 
-For low code and high performance, please refer to another material specifically introducing SPL: [esProc SPL, a data analysis engine reducing application cost by N times (raqsoft.com)](http://c.raqsoft.com/article/1689216140291)
+For low code and high performance, please refer to another material specifically introducing SPL: [esProc SPL, a data analysis engine reducing application cost by N times ](https://c.scudata.com/article/1689216140291)
 
 ### Versatility
 
