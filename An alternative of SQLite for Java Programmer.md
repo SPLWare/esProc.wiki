@@ -43,7 +43,7 @@ Stock.sort(TradeDate).group@i(Price<Price[-1]).max(~.len())
 It's okay to implement in a more natural way (SQL can not implement this process, and can only use the above roundabout multi-layer nested method):
 
 | | A| 
-| --- | 
+| --- | --- | 
 | 1| =cnt=0| 
 | 2| =Stock.sort(TradeDate).max(cnt=if(Price>Price[-1],cnt+1,0))| 
 
