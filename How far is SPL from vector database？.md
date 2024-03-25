@@ -31,25 +31,26 @@ Compared to the host languages (such as C++, Python) commonly used in vector dat
 SPL itself provides rich and flexible vector-related calculation methods and preprocessing methods, allowing us to quickly perform operations between vectors.
 
 For example, calculate the product of vectors:
-
-A=\[\[1,2\],\[2,3\],\[3,4\]\]
-B=\[\[1\],\[2\]\]
+```
+A=[[1,2],[2,3],[3,4]]
+B=[[1],[2]]
 M=mul(A,B)
-
+```
 Euclidean distance between vectors:
-
+```
 A1=10.(rand())
 A2=10.(rand())
 D= dis(A1, A2)
-
+```
 Cosine similarity after vector normalization:
-
+```
 C=( A1** A2).sum()
-
+```
 PCA dimensionality reduction:
-
-A=\[\[1,2,3,4\],\[2,3,1,2\],\[1,1,1,-1\],\[1,0,-2,-6\]\]
+```
+A=[[1,2,3,4],[2,3,1,2],[1,1,1,-1],[1,0,-2,-6]]
 A’=pca(A,2)
+```
 
 2\. Program logic that matches vector data type
 
