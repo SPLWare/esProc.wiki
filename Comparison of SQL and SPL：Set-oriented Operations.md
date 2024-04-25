@@ -135,7 +135,7 @@ SPL uses A.conj() function to calculate the concatenation of member sets when A 
 | 1 | =T("Scores.csv") |
 | 2 | [Math,English,PE] |
 | 3 | [4,3,2] |
-| 4 | =A3.conj(A1.select(SUBJECT\=\=A2(A3.#)).top(-~;SCORE)) |
+| 4 | =A3.conj(A1.select(SUBJECT\=\=A2(A3.#)).top(-\~;SCORE)) |
 
 **A1**: Import student scores table.
 
@@ -298,8 +298,8 @@ SPL uses A.isect() function to calculate intersection of all member sets if A is
 | --- | --- |
 | 1 | =T("Sales.csv").select(year(ORDERDATE)\=\=2014) |
 | 2 | =A1.group(month(ORDERDATE)) |
-| 3 | =A2.(~.groups(CUSTOMERID;sum(AMOUNT):AMOUNT)) |
-| 4 | =A3.(~.top(-10;AMOUNT).(CUSTOMERID)) |
+| 3 | =A2.(\~.groups(CUSTOMERID;sum(AMOUNT):AMOUNT)) |
+| 4 | =A3.(\~.top(-10;AMOUNT).(CUSTOMERID)) |
 | 5 | =A4.isect() |
 
 **A1**: Import Sales table from the source file and select records of the year 2014.
@@ -382,7 +382,7 @@ SPL offers the and sign “&” to calculate the union of sets. A&B represents t
 | 1 | =T("SalesOnline.csv").select(year(ORDERDATE)\=\=2014) |
 | 2 | =T("SalesStore.csv").select(year(ORDERDATE)\=\=2014) |
 | 3 | =A1.groups(PRODUCTID;   sum(AMOUNT):AMOUNT).select(AMOUNT>10000) |
-| 4 | =A2.groups(PRODUCTID; count(~):COUNT).select(COUNT>5) |
+| 4 | =A2.groups(PRODUCTID; count(\~):COUNT).select(COUNT>5) |
 | 5 | =A3.(PRODUCTID)&A4.(PRODUCTID) |
 
 **A1**: Import SalesOnline table from the source file and select records of the year 2014. 
@@ -444,8 +444,8 @@ SPL uses A.union() function to calculate union of all member sets when A is a se
 | --- | --- |
 | 1 | =T("Sales.csv") |
 | 2 | =A1.group(year(ORDERDATE)) |
-| 3 | =A2.(~.groups(PRODUCTID;count(~):COUNT)) |
-| 4 | =A3.(~.top(-5;COUNT).(PRODUCTID)) |
+| 3 | =A2.(\~.groups(PRODUCTID;count(\~):COUNT)) |
+| 4 | =A3.(\~.top(-5;COUNT).(PRODUCTID)) |
 | 5 | =A4.union() |
 
 **A1**: Import Sales table from the source file.
@@ -531,7 +531,7 @@ SPL uses the backslash “\” to calculate difference of sets. A\B represents t
 | --- | --- |
 | 1 | =T("SalesOnline.csv").select(year(ORDERDATE)\=\=2014) |
 | 2 | =T("SalesStore.csv").select(year(ORDERDATE)\=\=2014) |
-| 3 | =A2.groups(CUSTOMERID;   count(~):COUNT).select(COUNT>3) |
+| 3 | =A2.groups(CUSTOMERID;   count(\~):COUNT).select(COUNT>3) |
 | 4 | =A3.id(CUSTOMERID)\A1.id(CUSTOMERID) |
 
 **A1**: Import SalesOnline table from the source file and select records of the year 2014.
@@ -595,8 +595,8 @@ SPL offers A.diff() function to calculate difference of the first member set and
 | --- | --- |
 | 1 | =T("Sales.csv").select(year(ORDERDATE)\=\=2014) |
 | 2 | =A1.group(month(ORDERDATE)) |
-| 3 | =A2.(~.groups(CUSTOMERID;sum(AMOUNT):AMOUNT)) |
-| 4 | =A3.(~.top(-10;AMOUNT).(CUSTOMERID)) |
+| 3 | =A2.(\~.groups(CUSTOMERID;sum(AMOUNT):AMOUNT)) |
+| 4 | =A3.(\~.top(-10;AMOUNT).(CUSTOMERID)) |
 | 5 | =A4.diff() |
 
 **A1**: Import Sales table from the source file and select records of the year 2014.
@@ -763,8 +763,8 @@ SPL offers A.cor() function to calculate XOR of member sets when A is a set of s
 | --- | --- |
 | 1 | =T("Sales.csv").select(year(ORDERDATE)\=\=2014) |
 | 2 | =A1.group(month(ORDERDATE)) |
-| 3 | =A2.(~.groups(CUSTOMERID;   sum(AMOUNT):AMOUNT)) |
-| 4 | =A3.new(~.top(-3; AMOUNT):TOP3) |
+| 3 | =A2.(\~.groups(CUSTOMERID;   sum(AMOUNT):AMOUNT)) |
+| 4 | =A3.new(\~.top(-3; AMOUNT):TOP3) |
 | 5 | =A4.(TOP3.(CUSTOMERID).pos("RATTC")>0) |
 | 6 | =A5.cor() |
 
