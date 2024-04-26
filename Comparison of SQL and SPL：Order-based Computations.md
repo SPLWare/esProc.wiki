@@ -164,12 +164,12 @@ SPL accesses a neighboring record still by the relative sequence number in handl
 To access a neighboring record in an ordered set is the relative-position-based location operation. But to calculate the difference between the closing price of each day and the list price is the absolute-position-based location:
 
 ```
-SELECT day, price-**FIRST_VALUE**(price) OVER (ORDER BY day ASC) FROM tbl
+SELECT day, price-FIRST_VALUE(price) OVER (ORDER BY day ASC) FROM tbl
 ```
 
 Another example of same type is to calculate the difference between each day’s closing price and the highest closing price that appears in the 10<sup>th</sup> date:
 ```
-SELECT day, price-**NTH_VALUE**(price,**10**)OVER (ORDER BY day ASC) FROM tbl
+SELECT day, price-NTH_VALUE(price,10)OVER (ORDER BY day ASC) FROM tbl
 ```
 The complicated scenario is that the sequence number to be located is unknown and needs to be calculated:
 
