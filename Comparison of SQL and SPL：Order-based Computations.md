@@ -193,12 +193,12 @@ Below is the SQL query for calculating the median in multiple stocks:
 SELECT *
 FROM
     (SELECT code, day, price,
-    ROW_NUMBER() OVER (**PARTITION BY code** ORDER BY day ASC)
+    ROW_NUMBER() OVER (PARTITION BY code ORDER BY day ASC)
     FROM tbl) t1
     WHERE seq=(
         SELECT TRUNC((COUNT(*)+1)/2) middleSeq
         FROM tbl t2
-        WHERE **t1.code=t2.code**
+        WHERE t1.code=t2.code
     )
 ```
 
