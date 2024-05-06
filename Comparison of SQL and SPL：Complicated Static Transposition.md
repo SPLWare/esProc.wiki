@@ -154,7 +154,7 @@ Though the table structure after transposition is definite, it is still complica
 | 1 | =create(PER_CODE,DATE,IN,OUT,BREAK,RETURN) |
 | 2 | =T("DailyTime.txt").sort(PER_CODE,DATE,TIME) |
 | 3 | =A2.group((#-1)\7).(~([1,7,2,3,1,7,5,6])) |
-| 4 | >A1.record(A3.conj([~.PER_CODE,~.DATE]|~.(TIME).m([1,2,3,4])|[~.PER_CODE,~.DATE]|~.(TIME).m([5,6,7,8]))) |
+| 4 | >A1.record(A3.conj([\~.PER_CODE,~.DATE]\|\~.(TIME).m([1,2,3,4])\|[\~.PER_CODE,\~.DATE]\|\~.(TIME).m([5,6,7,8]))) |
 
 **A1**: Create an empty table according to the specified data structure.
 
@@ -292,7 +292,7 @@ It is complicated to do this with A.pivot() function. According to the logic in 
 | --- | --- |
 | 1 | =create(NAME,${12.string()}) |
 | 2 | =T("Payment1.txt").select(year(ORDER_DATE)==2014).group(CUSTOMERID) |
-| 3 | >A2.((m12=12.(null),~.(m12(month(ORDER_DATE))=UNPAID),   m12.(~=ifn(~,~[-1])),A1.record(NAME|m12))) |
+| 3 | >A2.((m12=12.(null),\~.(m12(month(ORDER_DATE))=UNPAID),   m12.(\~=ifn(\~,\~[-1])),A1.record(NAME\|m12))) |
 
 **A1**: Create an empty table of the target data structure.
 
