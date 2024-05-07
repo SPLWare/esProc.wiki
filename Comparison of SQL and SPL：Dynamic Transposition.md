@@ -87,7 +87,7 @@ The target fields are not extracted from a specific field dynamically but need t
 | --- | --- |
 | 1 | =T("Income.txt").group(NAME) |
 | 2 | =A1.max(~.len()) |
-| 3 | =create(NAME,   ${A2.("SOURCE"/~/", INCOME"/~).concat@c()}) |
+| 3 | =create(NAME,   ${A2.("SOURCE"/\~/", INCOME"/\~).concat@c()}) |
 | 4 | >A1.(A3.record(~.NAME \| ~.conj([SOURCE,   INCOME]))) |
 
 **A1**: Import the Income table and group it by name.
@@ -159,7 +159,7 @@ Join up the three source tables through their associated relationships and do th
 | 3 | =T("OrderDetail.txt").switch(PRODUCTID,A2:ID).group(ID) |
 | 4 | =join(A1:ORDERS,ID;A3:DETAIL,ID) |
 | 5 | =create(DATE,CUSTOMERID,${A4.max(DETAIL.len()).("PRODUCT"/\~/","/"COUNT"/\~).concat@c()}) |
-| 6 | >A4.run(A5.record([ORDERS.ORDER_DATE,ORDERS.CUSTOMERID]|DETAIL.([PRODUCTID.NAME,COUNT]).conj())) |
+| 6 | >A4.run(A5.record([ORDERS.ORDER_DATE,ORDERS.CUSTOMERID]\|DETAIL.([PRODUCTID.NAME,COUNT]).conj())) |
 
 **A1**: Import Orders table and select records of the year 2014.
 
