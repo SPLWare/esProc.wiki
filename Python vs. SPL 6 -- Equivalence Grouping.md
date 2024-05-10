@@ -301,7 +301,7 @@ ma.SALARY-mi.SALARY):SALARY_DIF)
 
 SPL uses the group() function to get the grouped subsets, and minp() and maxp() functions return the members with minimum and maximum values by computing the to-be-calculated fields directly. The operation is done without any letup and fits perfectly with the logic of thinking. The code is similar to the groups() function, which only looks simple in this form, but essentially it is:
 
-A9=A2.group(DEPT).new(DEPT,(ma=~.minp(BIRTHDAY),mi=~.maxp(BIRTHDAY),ma.SALARY-mi.SALARY):SALARY_DIF)
+A9=A2.group(DEPT).new(DEPT,(ma=\~.minp(BIRTHDAY),mi=\~.maxp(BIRTHDAY),ma.SALARY-mi.SALARY):SALARY_DIF)
 
  
 
