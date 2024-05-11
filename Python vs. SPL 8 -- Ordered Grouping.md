@@ -73,7 +73,7 @@ In order to group every three rows, we can divide the sequence number by 3 and t
   </tr>
   <tr>
    <td>3</td>
-   <td>=A2.group((#-1)\3).new(\~.max(time):time,\~.mode(a):a,\~.mode(b):b)</td>
+   <td>=A2.group((#-1)\3).new(~.max(time):time,~.mode(a):a,~.mode(b):b)</td>
    <td>/group and aggregate</td>
   </tr>
  </tbody>
@@ -85,7 +85,7 @@ In SPL, we can get the grouping key with “#” rather than calculating an extr
 A3=A2.group@n((#+2)\3)...
 ```
 
-## Grouping when values chang****e
+## Grouping when values change
 
 Sometimes the data are ordered originally, we want to group only the adjacent records with the same value together during grouping, for example:
 
@@ -268,7 +268,7 @@ The logic of this operation in Python stays the same with the previous two examp
   </tr>
   <tr>
    <td>11</td>
-   <td>=A10.group@i(code=="x").conj((l=\~.len(),if(l&lt;2,,\~.m(2:)(rand(l-1)+1))))</td>
+   <td>=A10.group@i(code=="x").conj((l=~.len(),if(l&lt;2,,~.m(2:)(rand(l-1)+1))))</td>
    <td>/group with changed conditions</td>
   </tr>
  </tbody>
