@@ -255,7 +255,7 @@ Python uses the melt function to perform the expansion from columns to rows.
   </tr>
   <tr>
    <td>9</td>
-   <td>=A7.news(A8;STUDENTID,\~:SUBJECT,A7.\~.field(\~):SCORE)</td>
+   <td>=A7.news(A8;STUDENTID,~:SUBJECT,A7.~.field(~):SCORE)</td>
    <td>/expand columns to rows</td>
   </tr>
  </tbody>

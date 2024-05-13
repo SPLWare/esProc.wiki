@@ -12,9 +12,9 @@ Final score table
 <table>
  <tbody>
   <tr>
-   <td>**studentid**</td>
-   <td>**fscore**</td>
-   <td>**…**</td>
+   <td>studentid</td>
+   <td>fscore</td>
+   <td>…</td>
   </tr>
   <tr>
    <td>s1087</td>
@@ -44,9 +44,9 @@ Usual score table
 <table>
  <tbody>
   <tr>
-   <td>**studentid**</td>
-   <td>**uscore**</td>
-   <td>**…**</td>
+   <td>studentid</td>
+   <td>uscore</td>
+   <td>…</td>
   </tr>
   <tr>
    <td>s1050</td>
@@ -169,9 +169,9 @@ Elective score table
 <table>
  <tbody>
   <tr>
-   <td>**studentid**</td>
-   <td>**escore**</td>
-   <td>**…**</td>
+   <td>studentid</td>
+   <td>escore</td>
+   <td>…</td>
   </tr>
   <tr>
    <td>s1051</td>
@@ -304,11 +304,11 @@ Order table (the primary table of order detail table)
 <table>
  <tbody>
   <tr>
-   <td>**storeid**</td>
-   <td>**orderid**</td>
-   <td>**client**</td>
-   <td>**location**</td>
-   <td>**…**</td>
+   <td>storeid</td>
+   <td>orderid</td>
+   <td>client</td>
+   <td>location</td>
+   <td>…</td>
   </tr>
   <tr>
    <td>s101</td>
@@ -346,11 +346,11 @@ Order detail table (the sub table of order table)
 <table>
  <tbody>
   <tr>
-   <td>**storeid**</td>
-   <td>**orderid**</td>
-   <td>**productid**</td>
-   <td>**price**</td>
-   <td>**…**</td>
+   <td>storeid</td>
+   <td>orderid</td>
+   <td>productid</td>
+   <td>price</td>
+   <td>…</td>
   </tr>
   <tr>
    <td>s101</td>
@@ -508,9 +508,9 @@ Store information table (primary table)
 <table>
  <tbody>
   <tr>
-   <td>**storeid**</td>
-   <td>**province**</td>
-   <td>**…**</td>
+   <td>storeid</td>
+   <td>province</td>
+   <td>…</td>
   </tr>
   <tr>
    <td>s101</td>
@@ -651,10 +651,10 @@ Order table (primary table)
 <table>
  <tbody>
   <tr>
-   <td>**orderid**</td>
-   <td>**clientid**</td>
-   <td>**date**</td>
-   <td>**…**</td>
+   <td>orderid</td>
+   <td>clientid</td>
+   <td>date</td>
+   <td>…</td>
   </tr>
   <tr>
    <td>10012</td>
@@ -688,10 +688,10 @@ Order detail table (sub table)
 <table>
  <tbody>
   <tr>
-   <td>**orderid**</td>
-   <td>**productid**</td>
-   <td>**price**</td>
-   <td>**…**</td>
+   <td>orderid</td>
+   <td>productid</td>
+   <td>price</td>
+   <td>…</td>
   </tr>
   <tr>
    <td>10012</td>
@@ -725,10 +725,10 @@ Payment collection table (sub table)
 <table>
  <tbody>
   <tr>
-   <td>**orderid**</td>
-   <td>**term**</td>
-   <td>**payment**</td>
-   <td>**…**</td>
+   <td>orderid</td>
+   <td>term</td>
+   <td>payment</td>
+   <td>…</td>
   </tr>
   <tr>
    <td>10012</td>
@@ -886,4 +886,3 @@ When performing association, Python copies two tables to create a new wide table
 While SPL only establishes associative relation on two tables rather than copying data, and uses the relation to complete the operation quickly, which occupies less memory and achieves high efficiency. In addition, when associating multiple tables, SPL can still use the same method of two-table association to deal with N tables without complex detour.
   
 When associating primary table with sub tables (one-to-many), we first aggregate the sub tables and then associate them with primary table, which forms the homo-dimension association, so they are introduced together.
-<br>
