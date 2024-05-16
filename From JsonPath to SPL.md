@@ -243,7 +243,7 @@ To obtain the above results, we should first do an ordered grouping by name, tha
 | --- | --- | 
 | 1 | =json(httpfile("http://127.0.0.1:6868/api/getDuty").read()) | 
 | 2 | =duty.group@o(name)| 
-| 3 | =A2.new(name,~.m(1).date:begin,~.m(-1).date:end)|  
+| 3 | =A2.new(name,\~.m(1).date:begin,~.m(-1).date:end)|  
 
 In addition to strong computing power, SPL also provides rich data source interfaces. In addition to file and Restful mentioned above, it also supports MongoDB, ElasticSearch, etc. For details, please refer to the official website.
 
