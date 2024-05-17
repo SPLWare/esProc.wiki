@@ -373,8 +373,8 @@ The file *book1.xml* stores book information, where the author node has author n
 
 The code rearranges XML data into a structured two-dimensional table, where each author field value is displayed in the format of “author name[country] and where comma is used to separate information of multiple authors, and query the table to get information of books published in the year 2005. Below is the result set:
 
-| <strong>title</strong> | <strong>category</strong> | <strong>year</strong> | <strong>author</strong> | <strong>info</strong> |
-| --- | --- | --- | --- | --- | --- |
+| title</strong> | <strong>category</strong> | <strong>year</strong> | <strong>author</strong> | <strong>info</strong> |
+| --- | --- | --- | --- | --- |
 | Everyday Italian | COOKING | 2005 | Giada De Laurentiis[it] | Hello Italian! |
 | Harry Potter | CHILDREN | 2005 | J K. Rowling[uk] | Hello Potter! |
 | XQuery Kick Start | WEB | 2005 | James McGovern[us],Per Bothner[us] | Hello XQuery |
