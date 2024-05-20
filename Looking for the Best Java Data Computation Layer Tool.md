@@ -1,4 +1,4 @@
-Sometimes it is inconvenient to perform computations for a JAVA project using the database, hence the data computation layer of Java is used. In this essay, we take a deep dive into four types of data computation layer tool (class libraries) to compare their structured data computation capabilities and basic functionalities, including integration & deployment, source data support, hot-deployment support, debugging, etc. Looking [Looking for the Best Java Data Computation Layer Tool](http://c.raqsoft.com/article/1619580519161) for details.
+Sometimes it is inconvenient to perform computations for a JAVA project using the database, hence the data computation layer of Java is used. In this essay, we take a deep dive into four types of data computation layer tool (class libraries) to compare their structured data computation capabilities and basic functionalities, including integration & deployment, source data support, hot-deployment support, debugging, etc. Looking [Looking for the Best Java Data Computation Layer Tool](https://c.scudata.com/article/1619580519161) for details.
 
 ---
 
