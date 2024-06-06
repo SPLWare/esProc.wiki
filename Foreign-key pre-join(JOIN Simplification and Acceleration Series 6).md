@@ -1,5 +1,5 @@
 Let’s move on to look at how to increase JOIN query performance by making use of certain features of JOINs. As this involves lots of details, we’ll just list some easy-to-understand cases. You can find the complete illustrations in Performance Optimization e-book and related articles in https://c.scudata.com.
- 
+
 Let’s begin from the in-memory foreign-key-based join operations:
 Here are two tables:
 ```
@@ -25,7 +25,7 @@ FROM orders
 JOIN customer ON orders.cid=customer.id
 GROUP BY customer.city
 ```
-Generally, the database uses hash join algorithm to calculate hash values of the associative keys respectively in the two tables and match the values. 
+Generally, the database uses hash join algorithm to calculate hash values of the associative keys respectively in the two tables and match the values.
 
 ---
 
