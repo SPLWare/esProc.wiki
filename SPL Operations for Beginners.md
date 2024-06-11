@@ -147,13 +147,13 @@ Adata table is also a set. We can directly reference a member of this set using 
 
 A2 calculates the minimum difference between the sale amount and the cost. A3 gets the maximum monthly sales increment.
 
-In a data table, records are its members. A field of the current record is written as ~.sales, where ~ can be omitted in many cases. ~.sales-~[-1].sales, for instance, can be just written as sales-sales[-1]. 
+In a data table, records are its members. A field of the current record is written as ~.sales, where ~ can be omitted in many cases. \~.sales-\~[-1].sales, for instance, can be just written as sales-sales[-1]. 
 
 Learn and find more about symbols ~,#and [] in <a href="https://c.scudata.com/article/1636855894375" rel="nofollow" target="_blank">SPL Programming - [Sequence As a Whole] Lambda Syntax</a>.
 
 The Java Stream and Kotlin supports Lambda syntax, too, but they do not offer specialized design for processing structured data. As a result, we need to take the current record as a parameter to pass to the function defined with Lambda syntax and should always write it explicitly when referencing a field of the current member. When we calculate the profit using sale amount and cost and if name of the parameter representing the current member is x, for instance, the expression, rather than involving field names only, should be “x.sales - x.costs”. Java also does not offer symbols ~,#, [] as SPL does.
 
-## Orderliness and position-based coding**
+## Orderliness and position-based coding
 
 The SPL data table is an ordered set. Its records are numbered in order starting from 1. The ordinal number of a record represents its position in an ordered set, which constitutes **orderliness**.
 
