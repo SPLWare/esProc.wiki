@@ -56,8 +56,9 @@ The second is the **performance** caused by complex SQL coding. Although more ef
 Since the computing system of SQL (database) is closed, and data can only be calculated after being loaded into database, and usually, database can only be deployed independently, it leads to a bloated and heavy framework; In addition, the computing ability of SQL is actually imperfect, and SQL is not suitable for handling some complex scenarios independently, and it has to adopt other technologies like Python, Java to make up for its shortcomings. However, these completely different technologies will increase the complexity of technology stack. Heavy and bloated framework and complex technology stack dramatically increases the O&M cost. By contrast, SPL is more open in computing ability, and able to calculate directly on various data sources, and supports independent or integrated use, and its framework is lighter. Moreover, SPL offers comprehensive functions, making it easy to implement complex computing, and making it possible to accomplish most tasks without other technologies, and its technology stack is simpler. Lightweight framework and simply technology stack make **O&M cost lower**.
 
 
+![imagepng](https://img.scudata.com.cn/file/2024/06/b58b8f7b741c4202a9331849190ba804_image.png)
 
-![image001png](https://img.scudata.com.cn/file/2023/07/b10f3739263e4d8a9b6ca91540c95c65_image001.png)
+
 
  
 SPL also has significant advantages over Java. Java is a full-featured programming language, and can handle any data computing task in theory. However, due to its too native nature and lack of necessary computation libraries, all computing tasks need to be developed from scratch, resulting in a difficulty to implement.
@@ -70,7 +71,8 @@ In contrast, SPL does not have these problems, because it provides rich computin
 
 
 
-![image003png](https://img.scudata.com.cn/file/2023/07/35c05471c9a241e1af67a5b24bc6bfa3_image003.png)
+![imagepng](https://img.scudata.com.cn/file/2024/06/62dca5c372e54c00af0597383850c72e_image.png)
+
 
 
  
@@ -84,7 +86,9 @@ The advantages of SPL in terms of development and performance have been describe
 
 
 
-![image005png](https://img.scudata.com.cn/file/2023/07/9b13b06704444d03a6eca5d8c0547cfd_image005.png)
+
+![imagepng](https://img.scudata.com.cn/file/2024/06/eadb3942c10d47f3818c7a7bd3c2027d_image.png)
+
 
  
 Overall, SPL can achieve a **cost reduction of several times in development, hardware, and O&M** compared to SQL, Java, and Python.
@@ -101,7 +105,7 @@ This is a batch job scenario for car policies of an insurance company, which nee
 
 When using esProc SPL to do the same task, it only takes 17 minutes, that's a 6.5-fold increase, and the code volume is reduced from 1800 lines to 500 lines. That's what we said earlier, SPL allows you to write simply, and makes the running speed faster.
 
-Case details: [Open-source SPL optimizes batch operating of insurance company from 2 hours to 17 minutes](http://c.raqsoft.com/article/1644827119694)
+Case details: https://c.scudata.com/article/1644827119694
 
 ### Batch job of loan agreements of a bank
 
@@ -109,7 +113,7 @@ This is also a batch job scenario. The bank does this job on a small machine wit
 
 When using esProc SPL to do the same task, it only takes 10 minutes, speeding up by 8.5 times, and reducing the code volume from 3300 lines to 500 lines. The main reason for speedup is the utilization of SPL’s features like ordered computation and multi-purpose traversal.
 
-Case details: [Open-source SPL speeds up batch operating of bank loan agreements by 10+ times](http://c.raqsoft.com/article/1644215913288)
+Case details: https://c.scudata.com/article/1644215913288
 
 Then let's look at two on-line query cases.
 
@@ -119,7 +123,7 @@ A bank provides the public with a service to query current account details throu
 
 After adopting esProc SPL, the detail data is stored orderly by account number. By means of SPL’s external storage index and ordering technology, the information under an account number can be quickly accessed, and associated with the branch code in memory. In this way, not only the real-time query and real-time association are implemented, but it can handle high concurrency. Finally, esProc SPL achieves the effect of 6 ES nodes on 1 node, and implements real-time association with zero waiting time for branch information update.
 
-Case details: [Open-source SPL turns pre-association of query on bank mobile account into real-time association](http://c.raqsoft.com/article/1643533607375)
+Case details: https://c.scudata.com/article/1643533607375
 
 ### Calculation of the number of unique loan clients of a bank
 
@@ -127,7 +131,7 @@ A bank's loan business involves many indexes such as loan balance, guarantee typ
 
 After the bank employs SPL, the calculation of indexes is implemented in real time by means of ordered merge, boolean dimension sequence and multi-thread parallel computing, etc., the performance requirement is satisfied, and the calculation time for 10 concurrency and 2000 indexes in total is less than 3 seconds. There is no need to prepare the data in advance, and you can instantly select any label combination, and get query results in real time. 
 
-Case details: [Open-source SPL optimizes bank pre-calculated fixed query to real-time flexible query](http://c.raqsoft.com/article/1672279362788)
+Case details: https://c.scudata.com/article/1672279362788
 
 There is a big difference between off-line batch job and on-line query. The former often involves a large amount of data, and the calculation logic is very complex, but it does not involve concurrency query, nor does it require calculating in real time, and it only needs to accomplish the calculation in a specified time; the latter is just the opposite, it involves large concurrency number, requires high real-time, it is usually difficult to achieve processing. esProc SPL is well suited for both scenarios.
 
@@ -196,7 +200,7 @@ SPL provides ordered grouping. Although the implementation idea is the same as t
 For the second example:
 
 | | 	A	| |
-| --- | --- |--- |
+| --- | --- | 
 | 1	| =file(“data.ctx”).create().cursor()	| | 
 | 2	| =A1.groups(;top(-10,amount))	| Top 10 orders| 
 | 3	| =A1.groups(area;top(-10,amount))	| Top 10 orders of each area| 
@@ -276,13 +280,13 @@ As we mentioned above, SPL is equivalent to the invention of multiplication base
 
 
 
-![image007png](https://img.scudata.com.cn/file/2023/07/2abad5eded114fd18d5c066bcb00f017_image007.png)
+![imagepng](https://img.scudata.com.cn/file/2024/06/1c174071fdaa46449ae922d61ccdac66_image.png)
 
 
  
 For example, the multipurpose traversal algorithm can achieve the effect of multiple operations during one traversal; foreign key as pointer can map the foreign key field as the address of the record to which the foreign key points, making it more efficient when using this record again; double increment segmentation can adapt to the rapidly expanding data scale, making it very efficient to store and access the data.
 
-For more information: visit: [Performance Optimization - Preface](http://c.raqsoft.com/article/1641367696194)
+For more information: visit: https://c.scudata.com/article/1641367696194
 
 Then, why doesn't Java work well either?
 
@@ -311,7 +315,9 @@ We explained the reason why it is simple to code and fast to run in esProc SPL a
 Now let's take a closer look at the technical characteristics of esProc SPL.
  
 
-![image009png](https://img.scudata.com.cn/file/2023/07/fdd4ee511e1a44bb93ee80bd8a36fc3b_image009.png)
+
+![imagepng](https://img.scudata.com.cn/file/2024/06/8669c4e74dc1447ba1d22c280c9890ba_image.png)
+
 
 
 
@@ -322,8 +328,9 @@ After normal installation, esProc takes up less than 1G of space, most of which 
 Except for JVM, esProc has no other hard requirements on operating environment. The requirements for the capacities of hard disk and memory are related to the computing task and could vary greatly from different tasks. When performing the same commuting task, esProc usually requires less hardware resources than traditional databases (especially for distributed database). Increasing memory’s capacity, choosing a CPU with a higher frequency and number of cores, and utilizing an SSD usually have a positive impact on improving computing performance.
 
 
+![imagepng](https://img.scudata.com.cn/file/2024/06/082841b1c294461fa7d3cb72b31b3106_image.png)
 
-![image011png](https://img.scudata.com.cn/file/2023/07/da8c360bfe8148d7b944a5bace990cb3_image011.png)
+
 
 
  
@@ -406,7 +413,9 @@ Since the file-based storage doesn’t require database, and there is no metadat
 
 
 
-![image021png](https://img.scudata.com.cn/file/2023/07/a133c14532b045a3ab436d6d5b8a4407_image021.png)
+
+![imagepng](https://img.scudata.com.cn/file/2024/06/c605ef7908bf4b228b1a526981b1f654_image.png)
+
 
 
  
@@ -421,7 +430,9 @@ esProc designs special-format files (bin file and composite table) to store data
 In this sense, there is no action of “importing into database” or “exporting out of database” when exchanging data between esProc and external data source. However, there may be the action of data conversion, that is, converting external data to esProc format files to obtain more functionalities and better performance, or converting esProc format files to external data for other applications to use. All these conversion actions can be done using SPL.
 
 
-![image023png](https://img.scudata.com.cn/file/2023/07/da18b0a9fea64ddc80d5b7c2e6d5c882_image023.png)
+
+![imagepng](https://img.scudata.com.cn/file/2024/06/f74ee743f7174876ac709563e9439617_image.png)
+
 
  
 esProc does not manage data in principle, nor is it responsible for data security. To some extent, it can be said that esProc does not have and does not need a security mechanism.
@@ -443,7 +454,7 @@ Micro-service requires data processing at the application side, and hence releva
 
 Replacing Java/ORM with SPL to implement data calculation in micro-service can solve these problems efficiently. SPL has rich computing library and agile syntax, which can greatly simplify the development; SPL is an open system, and can process data of any source in real time; SPL is interpreted executed, naturally supporting hot swap; SPL’s efficient algorithms and parallel mechanism ensure computing performance. Therefore, SPL is an ideal computing engine in microservice.
 
-For more information: visit: [Open-source SPL Rings down the Curtain on ORM](http://c.raqsoft.com/article/1647501354587)
+For more information: visit: https://c.scudata.com/article/1647501354587
 
 ### Replace stored procedures
 
@@ -451,7 +462,7 @@ The shortcomings of stored procedures have a long history. Specifically, Stored 
 
 SPL is specially designed for complex structured data computing, and can be an excellent substitute for stored procedures and achieve the effect of outside-database stored procedures. SPL supports multi-step computation, and is naturally suited for complex calculations like stored procedure. SPL scripts are naturally migratable; the script only requires the read privilege of the database and will not cause database security problems; scripts of different applications are stored in different directories, which will not cause coupling between applications.
 
-For more information, visit: [Goodbye, Stored Procedures - the Love/Hate Thing](http://c.raqsoft.com/article/1646637335078)
+For more information, visit: https://c.scudata.com/article/1646637335078
 
 ### Eliminate intermediate tables from databases
 
@@ -459,7 +470,7 @@ When we use database, in order to improve query efficiency or simplify developme
 
 The objective of storing intermediate tables in database is to employ the database’s computing ability for subsequent computations. To solve the above-mentioned problem, we can place intermediate tables outside database, and store them as files, and implement the subsequent computations in SPL. External intermediate tables (files) are easier to manage, and storing them in different directories will not cause coupling problems between applications; this method can fully reduce the load of database, even without the need to deploy database.
 
-For more information: visit: [Open-source SPL Eliminates Tens of Thousands of Intermediate Tables from Databases](http://c.raqsoft.com/article/1652163420524)
+For more information: visit: https://c.scudata.com/article/1652163420524
 
 ### Handle endless report development requirements
 
@@ -467,7 +478,7 @@ The development of report/BI involves two stages: data preparation and data pres
 
 Adding a computing layer between report presentation and data source with the aid of SPL, the data preparation problem can be solved. SPL can simplify the data preparation of reports, make up for the lack of computing ability of reporting tools, and comprehensively improve the efficiency of report development. Once the data preparation of reports is implemented with tools, both report presentation and data preparation can quickly respond to handle endless report development needs at low cost.
 
-For more information: visit:[The Open-source SPL Optimizes Report Application and Handles Endless Report Development Needs](http://c.raqsoft.com/article/1642764157224)
+For more information: visit: https://c.scudata.com/article/1642764157224
 
 ### Programmable data routing to implement front-end calculation
 
@@ -475,7 +486,7 @@ Taking on too much business will make center data warehouse be in a heavy worklo
 
 SPL can solve this problem through converting high-frequency data to SPL files for storage, and providing efficient computing services for applications with SPL’s high-performance computing ability. In addition, SPL provides intelligent data routing function. If an application queries low-frequency data, SPL can automatically route the query request to data warehouse, which avoids the high cost of repeated construction and gives full play to flexible and efficient computing power with better result at lower implementation cost.
 
-For more information: visit: [Routable computing engine implements front-end database](http://c.raqsoft.com/article/1672364811904)
+For more information: visit: https://c.scudata.com/article/1672364811904
 
 ### Implementation of real-time HTAP through mixed computation
 
@@ -483,7 +494,7 @@ HTAP requirements are essentially the result of the inability to perform real-ti
 
 SPL supports mixed calculation on diverse data sources and has a natural ability to achieve real-time analysis. Storing well-organized historical cold data according to computing characteristics as files improves the computing performance, and transaction hot data is still stored in production database and can be read in real time. With these abilities, SPL can achieve efficient HTAP effect without changing the production system, and minimizes the risk and cost. SPL supports low-risk, high-performance and strong real-time HTAP by means of open, multi-source mixed computing ability.
 
-For more information: visit: [HTAP database cannot handle HTAP requirements](http://c.raqsoft.com/article/1666750912264)
+For more information: visit: https://c.scudata.com/article/1666750912264
 
 ### Implementation of Lakehouse through file computation
 
@@ -493,7 +504,7 @@ SPL can implement a real Lakehouse, Raw data can be stored directly in file syst
 
 SPL is more open, and can directly calculate data of any type, organized or not. For open format file data like txt, csv, json, SPL can calculate them directly, and for other types of data, SPL can perform a mixed calculation in real time. The calculation and organization of data can be done synchronically, which allows for more efficient utilization of data and maintains high performance when re-computing. A step-by-step approach is the correct method for implementing Lakehouse.
 
-For more information: visit: [The current Lakehouse is like a false proposition](http://c.raqsoft.com/article/1667439960234)
+For more information: visit: https://c.scudata.com/article/1667439960234
 
 ## FAQ
 
@@ -585,9 +596,9 @@ It is worth mentioning that SPL does not provide such a strong automatic optimiz
 
 SPL is dedicated to low code and high performance. SPL syntax is easy and much simpler than Java, and you can master it in hours and be skilled in weeks. What is difficult is to design optimization algorithms. Fortunately, it is not difficult to learn, and we have summarized the knowledge points as fixed routines. As long as you follow these routines, you can master them and become a master.
 
- [SPL Programming - Preface](http://c.raqsoft.com/article/1634722432114)
- [SPL Programming - Preface](http://c.raqsoft.com/article/1641367696194)
- [Is SPL more difficult or easier than SQL?](http://c.raqsoft.com/article/1669868875289)
+ https://c.scudata.com/article/1634722432114
+ https://c.scudata.com/article/1641367696194
+ https://c.scudata.com/article/1669868875289
 
 ### How to launch a performance optimization project
 
@@ -599,7 +610,7 @@ Most programmers are used to the way of thinking in SQL and are not familiar wit
 
 
  
-For more information: visit: [What should we do when SQL (and stored procedure) runs too slowly?](http://c.raqsoft.com/article/1663556292619)
+For more information: visit: https://c.scudata.com/article/1663556292619
 
 ## Summary
 
@@ -624,4 +635,3 @@ With the support of high computing ability, esProc SPL can achieve business goal
 **Sharp cost reduction**
 
 When these advantages are reflected in the cost, the development, hardware, O&M costs can be reduced by X times.
-
