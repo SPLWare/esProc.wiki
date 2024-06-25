@@ -199,8 +199,8 @@ SPL provides ordered grouping. Although the implementation idea is the same as t
 
 For the second example:
 
-| | 	A	| |
-| --- | --- | 
+| |  A | |
+| --- | --- |  --- | 
 | 1	| =file(“data.ctx”).create().cursor()	| | 
 | 2	| =A1.groups(;top(-10,amount))	| Top 10 orders| 
 | 3	| =A1.groups(area;top(-10,amount))	| Top 10 orders of each area| 
