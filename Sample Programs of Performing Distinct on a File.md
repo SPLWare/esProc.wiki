@@ -51,7 +51,7 @@ esProc SPL script:
 | 2  | =A1.id(CustomerId)  | Get IDs of all different customers  |
 | 3  | =file("e:/txt/2018c.xlsx").xlsexport(A2)  | Export unique IDs to *2018c.xlsx*  |
 
-Example 2: Find the different products each customer bought in 2018, and write key fields CustomerId and ProductId to *2018c_p.xls*x. 
+Example 2: Find the different products each customer bought in 2018, and write key fields CustomerId and ProductId to *2018c_p.xlsx*. 
 
 esProc SPL script:
 
@@ -59,7 +59,7 @@ esProc SPL script:
 |  --- | ---  | --- |
 | 1  | =file("e:/txt/order_2018.xlsx").xlsimport@t(CustomerId,ProductId)  | Import key fields of orders table of 2018  |
 | 2  | =A1.group@1(CustomerId,ProductId)  | Group by the key fields; @1 option enables getting the first record of each group only  |
-| 3  | =file("e:/txt/2018c_p.xlsx").xlsexport@t(A2)  | Export A2’s result to *2018c_p.xls*x  |
+| 3  | =file("e:/txt/2018c_p.xlsx").xlsexport@t(A2)  | Export A2’s result to *2018c_p.xlsx*  |
 
 #### 1.2.2. Retaining duplicates only
 
@@ -71,7 +71,7 @@ esProc SPL script:
 |  --- | ---  | --- |
 | 1  | =file("e:/txt/order_2018.xlsx").xlsimport@t()  | Import orders data of 2018  |
 | 2  | =A1.group(CustomerId,ProductId)  | Put records where same customer buys same product into one group  |
-| 3  | =A2.select(~.count()&gt;1).conj()  | Get groups where the number of records is greater than 1 and concatenate their records together  |
+| 3  | =A2.select(~.count()>1).conj()  | Get groups where the number of records is greater than 1 and concatenate their records together  |
 | 4  | =file("e:/txt/2018c_rebuy.xlsx").xlsexport@t(A3)  | Export A3’s result to *2018c_rebuy.xlsx*  |
 
  
@@ -91,7 +91,7 @@ Example: *all.txt* records information of real property owners nationwide, inclu
   201264197206271113-Mike
 ```
 
-Some owners have more than one house in different states and so they appear multiple times in the file. Now we want to remove the duplicates and retain only one registration record and export the result to* all2.txt*.
+Some owners have more than one house in different states and so they appear multiple times in the file. Now we want to remove the duplicates and retain only one registration record and export the result to *all2.txt*.
 
 esProc SPL script:
 
@@ -99,7 +99,7 @@ esProc SPL script:
 |  --- | ---  | --- |
 | 1  | =file("e:/txt/all.txt").cursor@s()  | Create the cursor; @s option enables generating a one-field table sequence with values being rows  |
 | 2  | =A1.groupx(_1)  | Group the one field in the cursor to remove the duplicate rows  |
-| 3  | =file("e:/txt/all2.txt").export(A2)  | Export the result to* all2.txt*.   |
+| 3  | =file("e:/txt/all2.txt").export(A2)  | Export the result to *all2.txt*.   |
 
  
 
@@ -109,7 +109,7 @@ We still take the orders table as an example. It is *orders.xlsx*, a big file th
 
 #### 2.2.1. Removing duplicates
 
-Example 1: Get the unique IDs of all customers that place an order and write them into *customers**.xlsx*.   
+Example 1: Get the unique IDs of all customers that place an order and write them into *customers.xlsx*.   
 
 esProc SPL script:
 
@@ -117,9 +117,9 @@ esProc SPL script:
 |  --- | ---  | --- |
 | 1  | =file("e:/txt/orders.xlsx").xlsimport@tc()  | Create cursor of the orders table  |
 | 2  | =A1.groupx(CustomerId)  | Group by CustomerId to get different customers  |
-| 3  | =file("e:/txt/customers.xlsx").xlsexport@t(A2)  | Write customer IDs to *customers**.xlsx*  |
+| 3  | =file("e:/txt/customers.xlsx").xlsexport@t(A2)  | Write customer IDs to *customers.xlsx*  |
 
-Find the different products each customer bought, and write key fields CustomerId and ProductId to *c_p.xls*x. 
+Find the different products each customer bought, and write key fields CustomerId and ProductId to *c_p.xlsx*. 
 
 esProc SPL script:
 
@@ -127,7 +127,7 @@ esProc SPL script:
 |  --- | ---  | --- |
 | 1  | =file("e:/txt/orders.xlsx").xlsimport@tc()  | Create cursor of the orders table   |
 | 2  | =A1.groupx(CustomerId,ProductId)  | Group by key field to get the IDs and products of different customers  |
-| 3  | =file("e:/txt/c_p.xlsx").xlsexport@t(A2)  | Export result to *c_p.xls*x  |
+| 3  | =file("e:/txt/c_p.xlsx").xlsexport@t(A2)  | Export result to *c_p.xlsx*  |
 
  
 
@@ -141,7 +141,7 @@ esProc SPL script:
 |  --- | ---  | --- |
 | 1  | =file("e:/txt/orders.xlsx").xlsimport@tc().sortx(CustomerId,ProductId)  | Create cursor of the orders table and sort it by key field  |
 | 2  | =A1.group(CustomerId,ProductId)  | Put records where same customer buys same product into one group  |
-| 3  | =A2.select(~.count()&gt;1).conj()  | Get groups where the number of records is greater than 1 and concatenate their records together  |
+| 3  | =A2.select(~.count()>1).conj()  | Get groups where the number of records is greater than 1 and concatenate their records together  |
 | 4  | =file("e:/txt/c_rebuy.xlsx").xlsexport@t(A3)  | Export A3’s result to *c_rebuy.xlsx*   |
 
  

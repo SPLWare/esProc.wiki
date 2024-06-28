@@ -147,7 +147,7 @@ There is a big file that records information of real property owners in each sta
 
 To find common records of the two files is to get their intersection. 
 
-Example: Find records of people who possess real property in both Washington state and New York state and write them to *w_n.txt*.
+Example: Find records of people who possess real property in both Washington state and New York state and write them to  *w_n.txt*.
 
 esProc SPL script:
 
