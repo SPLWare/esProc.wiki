@@ -100,7 +100,7 @@ The SPL script looks like this:
 | 3 | [A2(1).pos(?)>0,A2(2).pos(?)>0,A2(3).pos(?)>0] |
 | 4 | =A1.enum@r(A3,CITY) |
 | 5 | [municipalities, first-tier cities, second-tier cities] |
-| 6 | =A4.new(A5(#):AREA,~.sum(GDP)/~.sum(POPULATION)*10000:CAPITA_GDP) |
+| 6 | =A4.new(A5(#):AREA,\~.sum(GDP)/~.sum(POPULATION)*10000:CAPITA_GDP) |
 
 A1: import the city GDP table.
 
