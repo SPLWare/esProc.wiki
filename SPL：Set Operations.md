@@ -227,7 +227,7 @@ The SPL script is as follows:
 | --- | --- |
 | 1 | =T("Sales.csv") |
 | 2 | =A1.group(year(ORDERDATE)) |
-| 3 | =A2.(~.groups(PRODUCTID;count(~):COUNT)) |
+| 3 | =A2.(\~.groups(PRODUCTID;count(\~):COUNT)) |
 | 4 | =A3.(~.top(-5;COUNT).(PRODUCTID)) |
 | 5 | =A4.union() |
 
