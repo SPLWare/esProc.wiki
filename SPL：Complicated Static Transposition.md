@@ -32,7 +32,7 @@ The SPL script is as follows:
 | 1 | =create(PER_CODE,DATE,IN,OUT,BREAK,RETURN) |
 | 2 | =T("DailyTime.txt").sort(PER_CODE,DATE,TIME) |
 | 3 | =A2.group((#-1)\7).(~([1,7,2,3,1,7,5,6])) |
-| 4 | >A1.record(A3.conj([~.PER_CODE,~.DATE]|~.(TIME).m([1,2,3,4])|[~.PER_CODE,~.DATE]|~.(TIME).m([5,6,7,8]))) |
+| 4 | >A1.record(A3.conj([\~.PER_CODE,\~.DATE]\|\~.(TIME).m([1,2,3,4])\|[\~.PER_CODE,\~.DATE]\|\~.(TIME).m([5,6,7,8]))) |
 
 A1: Create an empty table according to the target structure.
 
