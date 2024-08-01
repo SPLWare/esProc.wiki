@@ -74,7 +74,7 @@ The SPL script is as follows:
 | --- | --- |
 | 1 | =create(NAME,${12.concat@c()}) |
 | 2 | =T("UserPayment.txt").select(year(ORDER_DATE)==2014).group(CUSTOMERID) |
-| 3 | >A2.((m12=12.(null),\~.(m12(month(ORDER_DATE))=UNPAID), m12.(\~=ifn(\~,\~[-1])),A1.record(NAME|m12))) |
+| 3 | >A2.((m12=12.(null),\~.(m12(month(ORDER_DATE))=UNPAID), m12.(\~=ifn(\~,\~[-1])),A1.record(NAME\|m12))) |
 
 A1: Create an empty table according to the target structure.
 
