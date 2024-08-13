@@ -19,10 +19,10 @@ An aggregate operation summarizes data and returns the result. An aggregation is
 |  | A | B |
 | --- | --- | --- |
 | 1 | =connect("db") | / Connect to database |
-| 2 | =A1.query("select * from   GDP") | / Query <em>GDP</em> table |
+| 2 | =A1.query("select * from   GDP") | / Query *GDP* table |
 | 3 | [["Beijing","Shanghai","Tianjin","Chongqing"].pos(?)>0,<br>["Beijing","Shanghai","Guangzhou","Shenzhen"].pos(?)>0,<br>["Chengdu","Hangzhou","Chongqing","Wuhan","Xian","Suzhou",<br>"Tianjin","Nanjing","Changsha","Zhengzhou","Dongguan","Qingdao",<br>"Shenyang","Ningbo","Kunming"].pos(?)>0] | / Enumerate direct-controlled cities,   first-tier cities and second-tier cities respectively |
-| 4 | =A2.enum@r(A3,City) | / Group records in <em>GDP</em> table according to the enumerated sequences   of cities  |
-| 5 | =A4.new(A3(#):Area,~.sum(GDP)/~.sum(Population)*10000:CapitaGDP) | / Calculate GDP per capita in each   group, during which sum() function is used to calculate sum |
+| 4 | =A2.enum@r(A3,City) | / Group records in *GDP* table according to the enumerated sequences   of cities  |
+| 5 | =A4.new(A3(#):Area,\~.sum(GDP)/\~.sum(Population)*10000:CapitaGDP) | / Calculate GDP per capita in each   group, during which sum() function is used to calculate sum |
 
 A5’s result:
 
@@ -54,7 +54,7 @@ A5’s result:
 | 1 | =connect("db") | / Connect to data source |
 | 2 | =A1.query("select * from Orders   where  Customer='ANATR'order by   OrderDate") | / Get orders records of customer ANATR   and sort them by order date |
 | 3 | =A2.group@i(OrderDate>max(FinishDate[,-1])) | / Group the selected orders records,   during which a new group is created when the order date of the current record   is later than all previous finish dates |
-| 4 | =A3.new(Customer,~.min(OrderDate):OrderDate,~.max(FinishDate):FinishDate) | / For each group, min() function gets   the earliest order date and max() function gets the latest finish date, and   use them respectively as the new order date and the new finish date  |
+| 4 | =A3.new(Customer,\~.min(OrderDate):OrderDate,\~.max(FinishDate):FinishDate) | / For each group, min() function gets   the earliest order date and max() function gets the latest finish date, and   use them respectively as the new order date and the new finish date  |
 
 A4’s result:
 
@@ -151,7 +151,7 @@ A4’s result:
 
 |  | A | B |
 | --- | --- | --- |
-| 1 | =connect("db").query("select    * from sales") | / Connect to the data source to query <em>sales</em> table |
+| 1 | =connect("db").query("select    * from sales") | / Connect to the data source to query *sales* table |
 | 2 | =A1.select(year(OrderDate)==2014) | / Get records of 2014 |
 | 3 | =A2.group(month(OrderDate)) | / Group records of 2014 by months |
 | 4 | =A3.(~.groups(Customer;  sum(Amount):Amount)) | / Group records in each group by   customers and calculate each customer’s total amount |
