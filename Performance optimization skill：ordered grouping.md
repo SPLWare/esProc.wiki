@@ -25,8 +25,10 @@ SQL query statement:
       orderid, sum(amount) as amount, count(detailid) as details
    from orderdetail_1
    group by orderid;
-  /*+ parallel(n)*/ is used for parallel test and n is the number of parallel.
 ```
+
+/*+ parallel(n)*/ is used for parallel test and n is the number of parallel.
+
 ### 2.SPL
 
 SPL script:
@@ -73,8 +75,9 @@ SQL query statement:
       group by orderid
       )
    where sum_amount<35;
-  /*+ parallel(n)*/ is used for parallel test and n is the number of parallel .
 ```
+/*+ parallel(n)*/ is used for parallel test and n is the number of parallel .
+
 
 ### 2.SPL 
 
