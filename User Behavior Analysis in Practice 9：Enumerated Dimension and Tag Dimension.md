@@ -105,7 +105,7 @@ When there are a lot of enumerated fields, we can name the value list file after
 | --- | --- |
 | 6 | [OS,Browser] |
 | 7 | =A6.(file(~/".txt").import@i()) |
-| 8 | =A6.("A7("/#/").pos("/~/"):"/~).concat@c() |
+| 8 | =A6.("A7("/#/").pos("/\~/"):"/~).concat@c() |
 
 A6 Define a sequence of enumerated field names.
 
@@ -160,7 +160,7 @@ Insert A5’s expression into A13’s expression in step 1 in the form of a macr
 | 5 | =(A3|A4).concat@c() |
 | 6 | [OS,Browser] |
 | 7 | =A6.(file(~/".txt").import@i()) |
-| 8 | =A6.("A7("/#/").pos("/~/"):"/~).concat@c() |
+| 8 | =A6.("A7("/#/").pos("/\~/"):"/~).concat@c() |
 | 9 | =connect("demo").cursor@x("select * from T order by Time") |
 | 10 | =A9.new(Time,UserID,EventType, **${A8}**, **${A5}**) |
 | 11 | =file("T.ctx").create(#Time,UserID,EventType,OS,Browser,……,b1,b2,……) |
@@ -216,7 +216,7 @@ SPL can automatically generate filtering expressions when there are a lot of enu
 | 12 | ="{OS:[Android,IOS],Browser:[Chrome,Edge,Safari]}" |
 | 13 | =json(A12) |
 | 14 | =A13.fname() |
-| 15 | =A14.(file(~/".txt").import@i().(A13.field(A14.~).contain(~))) |
+| 15 | =A14.(file(\~/".txt").import@i().(A13.field(A14.\~).contain(~))) |
 | 16 | =A14.("A15("/#/")("/~/")") |
 | 17 | =A16.concat("&&") |
 
@@ -255,7 +255,7 @@ SPL can automatically generate filtering expressions when there are a lot of bin
 | 7 | >A6(A1|A2)=1 |
 | 8 | =A4.group((#-1)\16) |
 | 9 | =A6.group((#-1)\16) |
-| 10 | =A8.len().("and(A9("/~/"),b"/~/")==A8("/~/")") |
+| 10 | =A8.len().("and(A9("/\~/"),b"/\~/")==A8("/~/")") |
 | 11 | =A10.concat("&&") |
 
 A1 Define a sequence of ordinal numbers of binary fields whose values are required to be true according to the filtering condition.
