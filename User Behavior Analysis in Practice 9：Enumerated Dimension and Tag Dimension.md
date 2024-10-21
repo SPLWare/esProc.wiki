@@ -303,12 +303,12 @@ Insert A11’s expression into A19’s expression in step 5 in the form of a mac
 | 7 | >A6(A1|A2)=1 |
 | 8 | =A4.group((#-1)\16) |
 | 9 | =A6.group((#-1)\16) |
-| 10 | =A8.len().("and(A9("/~/"),b"/~/")==A8("/~/")") |
+| 10 | =A8.len().("and(A9("/\~/"),b"/\~/")==A8("/\~/")") |
 | 11 | =A10.concat("&&") |
 | 12 | ="{OS:[Android,IOS],Browser:[Chrome,Edge,Safari]}" |
 | 13 | =json(A12) |
 | 14 | =A13.fname() |
-| 15 | =A14.(file(~/".txt").import@i().(A13.field(A14.~).contain(~))) |
+| 15 | =A14.(file(\~/".txt").import@i().(A13.field(A14.\~).contain(\~))) |
 | 16 | =A14.("A15("/#/")("/~/")") |
 | 17 | =A16.concat("&&") |
 | 18 | >start=date("2022-03-15","yyyy-MM-dd"),end=date("2022-06-16","yyyy-MM-dd") |
