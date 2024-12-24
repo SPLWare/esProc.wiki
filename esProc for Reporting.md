@@ -6,7 +6,7 @@
 
 <div align="center">
     <h3> Technical Architecture</h3>
-    <img src="https://www.scudata.com/images/reporting/1.png" width="70%" />
+    <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/1.png" width="70%" />
 </div>
 
 ---
@@ -19,7 +19,7 @@
     <table style=" border:0; width:100%">
         <tr>
             <td>
-                <img src="https://www.scudata.com/images/reporting/2.png" width="400px" />
+                <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/2.png" width="400px" />
             </td> 
             <td>
             <div><strong>esProcPure Java</strong></div>
@@ -39,7 +39,7 @@
  
 <div align="center">
     <h3>Easy to develop and debug grid programming</h3>
-    <img src="https://www.scudata.com/images/reporting/3.png" width="70%" />
+    <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/3.png" width="70%" />
 </div>
 
 ---
@@ -114,10 +114,10 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:40%">
-            <img src="https://www.scudata.com/images/reporting/6.png"  >
+            <img  src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/6.png  >
         </td> 
-        <td style=" width:60%">
-            <img src="https://www.scudata.com/images/reporting/6-1.png" >
+        <td style="width:60%;">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/6-1.png" >
             <div align="center"><strong>Creating complex reports is simpler than BIRT/JasperReport</strong></div>
         </td> 
     </tr>
@@ -132,7 +132,7 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:40%">
-            <img src="https://www.scudata.com/images/reporting/7.png"  width="400px">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/7.png"  width="400px">
         </td> 
         <td style=" width:60%">
             <h3>Multi data source report</h3>
@@ -143,7 +143,7 @@ ORDER BY all_date.login_date;
 </table> 
 
 <div align="center">
-    <img src="https://www.scudata.com/images/reporting/7-2.png"  width="80%">
+    <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/7-2.png"  width="80%">
 </div>
  
  
@@ -158,7 +158,7 @@ ORDER BY all_date.login_date;
             <div> ✓ Mixed computing to implement real-time report of whole dat </div>
         </td> 
         <td style=" width:40%">
-            <img src="https://www.scudata.com/images/reporting/8.png"  width="400px">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/8.png"  width="400px">
         </td> 
     </tr>
 </table> 
@@ -167,7 +167,7 @@ ORDER BY all_date.login_date;
 
 <div align="center">
     <h3>Cross database migration</h3>
-    <img src="https://www.scudata.com/images/reporting/9.png"  width="70%">
+    <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/9.png"  width="70%">
     <div><strong>One SQL statement that works across all databases, allowing migration without altering the report.</strong></div>
 </div>
 
