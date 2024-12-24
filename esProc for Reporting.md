@@ -4,15 +4,15 @@
     <h2 style=" border-bottom:0;">esProc Reporting Solution</h2>
 </div>
 
-<div style="text-align: center;">
+<div align="center">
     <h3> Technical Architecture</h3>
 </div>
 
-<div style="text-align: center;">
+<div align="center">
     <img src="https://www.scudata.com/images/reporting/1.png" width="70%" />
 </div>
 
----
+--- 
 
 <div style="text-align: center;">
     <h3>Seamless integration with reporting tools/Java applications</h3>
@@ -39,15 +39,15 @@
     <h2 style=" border-bottom:0;">Development Efficiency Improvement</h2>
 </div>
  
-<div style="text-align: center;">
+<div align="center">
     <h3>Easy to develop and debug grid programming</h3>
 </div>
 
-<div style="text-align: center;">
+<div align="center">
     <img src="https://www.scudata.com/images/reporting/3.png" width="70%" />
 </div>
 
-<div style="text-align: center;">
+<div align="center">
     <h3>Simplify complex SQL of report</h3>
 </div>
 
@@ -108,9 +108,7 @@ ORDER BY all_date.login_date;
 
 <div align="center">
     <img src="https://www.scudata.com/images/reporting/6.png"  width="400px">
-</div>
-
-![image](https://www.scudata.com/images/reporting/6.png =400x){:.center-image}
+</div> 
 
 ![image](https://www.scudata.com/images/reporting/6-1.png)
 
