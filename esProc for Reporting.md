@@ -19,7 +19,7 @@
 </div>
 
 
-<table style=" border:0; ">
+<table style=" border:0; width:100%">
     <tr>
         <td>
             <img src="https://www.scudata.com/images/reporting/2.png" width="400px" />
@@ -106,7 +106,7 @@ ORDER BY all_date.login_date;
 
 ### Enrich report formats
 
-![image](https://www.scudata.com/images/reporting/6.png) 
+![image](https://www.scudata.com/images/reporting/6.png 400x){:.center-image}
 
 ![image](https://www.scudata.com/images/reporting/6-1.png)
 
