@@ -198,10 +198,10 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:50%">
-            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/11.png"  width="100%">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/11.png"  width="400">
         </td> 
         <td style=" width:50%">
-            <img src="https://www.scudata.com/images/reporting/11-1.png" width="100%">
+            <img src="https://www.scudata.com/images/reporting/11-1.png" width="500">
         </td> 
     </tr>
 </table> 
@@ -270,7 +270,7 @@ ORDER BY all_date.login_date;
         <td style=" width:50%">
             <h3>Multi threaded parallel data retrieval</h3>
             <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/15.png"  width="400">
-            <strong>Multi threaded parallel data retrieval, compatible with both homogeneous and heterogeneous databases, boosts query performance</strong>
+            <div><strong>Multi threaded parallel data retrieval, compatible with both homogeneous and heterogeneous databases, boosts query performance</strong></div>
         </td> 
         <td style=" width:50%">
             <div>Single table parallel data retrieval:</div>
