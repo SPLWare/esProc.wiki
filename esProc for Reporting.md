@@ -19,18 +19,20 @@
 </div>
 
 
-<div style="display:flex; align-items: flex-start; justify-content: space-between;">
-    <div style="margin-right:20px; margin:20px 20px; width:50%;">
-        <img src="https://www.scudata.com/images/reporting/2.png" width="80%" />
-    </div>
-    <div>
+<table style=" border:0; ">
+    <tr>
+        <td style=" width:50%; ">
+            <img src="https://www.scudata.com/images/reporting/2.png" />
+        </td> 
+        <td>
         <h5>esProcPure Java </h5>
         <ul>
             <li> ✓ Lightweight</li>
             <li> ✓ Embedded, no independent server</li>
             <li> ✓ JVM，JDK1.8 or above</li>
             <li> ✓ VM/Container/Android</li>
-    </div>
+        </td> 
+    </tr>
 </div> 
 
 <div style=" background: #3276e1; color: #fff; padding:20px; text-align:center; font-size:24px; font-weight:bold; ">
