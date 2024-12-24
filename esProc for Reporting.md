@@ -22,7 +22,7 @@
 <table style=" border:0; ">
     <tr>
         <td style=" width:50%; ">
-            <img src="https://www.scudata.com/images/reporting/2.png" />
+            <img src="https://www.scudata.com/images/reporting/2.png"  />
         </td> 
         <td>
         <h5>esProcPure Java </h5>
@@ -33,7 +33,7 @@
             <li> ✓ VM/Container/Android</li>
         </td> 
     </tr>
-</div> 
+</table> 
 
 <div style=" background: #3276e1; color: #fff; padding:20px; text-align:center; font-size:24px; font-weight:bold; ">
     <h2 style=" border-bottom:0;">Development Efficiency Improvement</h2>
