@@ -114,7 +114,7 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:40%">
-            <img  src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/6.png  >
+            <img  src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/6.png" >
         </td> 
         <td style="width:60%;">
             <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/6-1.png" >
