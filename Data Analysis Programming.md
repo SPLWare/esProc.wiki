@@ -1,20 +1,34 @@
 ![image](https://www.scudata.com/images/data-analysis/0.png)
 
-## Novel grid-style programming
+<div align="center">
+    <h2>Novel grid-style programming</h2>
+</div> 
 
-### Excel-like Grid-style programming
+<div align="center">
+    <h3>Excel-like Grid-style programming</h3>
+</div> 
 
 ![image](https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-SPL-Data-Analysis/1.png)
 
-### Excel-like Grid-style programming
+---
+ 
 
 ![image](https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-SPL-Data-Analysis/2.gif)
 
-### High Interactivity for Exploratory Analysis
+---
+
+<div align="center">
+    <h3>High Interactivity for Exploratory Analysis</h3>
+</div>  
 
 ![image](https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-SPL-Data-Analysis/4.gif)
 
-### XLL Plugin Helps Excel
+---
+
+<div align="center">
+    <h3>XLL Plugin Helps Excel</h3>
+</div>  
+
 
 Write SPL code in Excel directly
 
@@ -28,14 +42,23 @@ Write SPL code in Excel directly
     <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-SPL-Data-Analysis/5.png" width="60%" />
 </div>
  
+---
 
-## Concise and Powerful Code
+<div align="center">
+    <h2>Concise and Powerful Code</h2>
+</div> 
 
-### Comprehensive and Simple Operations
+<div align="center">
+    <h3>Comprehensive and Simple Operations</h3>
+</div> 
 
 ![image](https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-SPL-Data-Analysis/6.png)
 
-### Unique Set and Ordered Operations
+---
+
+<div align="center">
+    <h3>Unique Set and Ordered Operations</h3>
+</div> 
 
 > **calculate the longest consecutive rising days for each stock**
 
@@ -86,11 +109,20 @@ max_rise_df = pd.DataFrame(list(max_increase_days.items()), columns=['CODE', 'ma
 
 [What to use for data analysis programming: SPL,Python or SPL?](https://www.scudata.com/langding-page-scientist/)
 
-### Easy Big Data and Parallel Support
+---
+
+<div align="center">
+    <h3>Easy Big Data and Parallel Support</h3>
+</div> 
 
 ![image](https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-SPL-Data-Analysis/8.png)
 
-### Lightweight and Portable
+
+---
+
+<div align="center">
+    <h3>Lightweight and Portable</h3>
+</div>  
 
 <div align="center"> 
     <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-SPL-Data-Analysis/9.png" width="60%" />

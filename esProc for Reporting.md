@@ -168,7 +168,7 @@ ORDER BY all_date.login_date;
 <div align="center">
     <h3>Cross database migration</h3>
     <img src="https://www.scudata.com/images/reporting/9.png"  width="70%">
-    <strong>One SQL statement that works across all databases, allowing migration without altering the report.</strong>
+    <div><strong>One SQL statement that works across all databases, allowing migration without altering the report.</strong></div>
 </div>
 
 ---
@@ -198,10 +198,10 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:50%">
-            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/11.png"  width="400">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/11.png"  width="100%">
         </td> 
         <td style=" width:50%">
-            <img src="https://www.scudata.com/images/reporting/11-1.png" >
+            <img src="https://www.scudata.com/images/reporting/11-1.png" width="100%">
         </td> 
     </tr>
 </table> 
@@ -286,7 +286,7 @@ ORDER BY all_date.login_date;
 <div align="center">
     <h3>Simple Big Data and Parallel Computing</h3>
     <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/16.png"  >
-    <strong>An option to enable parallelism can significantly enhance computing performance</strong>
+    <div><strong>An option to enable parallelism can significantly enhance computing performance</strong></div>
 </div>
 
 ---
@@ -310,7 +310,7 @@ ORDER BY all_date.login_date;
 <div align="center">
     <h3>High performance algorithms</h3>
     <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/18.png"  >
-    <strong>Improve the performance of report computation</strong>
+    <div><strong>Improve the performance of report computation</strong></div>
 </div>
 
 ---
