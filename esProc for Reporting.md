@@ -9,25 +9,29 @@
     <img src="https://www.scudata.com/images/reporting/1.png" width="70%" />
 </div>
 
+---
+
 <div align="center">
     <h3>Seamless integration with reporting tools/Java applications</h3>
-    
+</div>
+
+<div align="center">
     <table style=" border:0; width:100%">
         <tr>
             <td>
                 <img src="https://www.scudata.com/images/reporting/2.png" width="400px" />
             </td> 
             <td>
-            <h5>esProcPure Java </h5>
-            <ul>
-                <li> ✓ Lightweight</li>
-                <li> ✓ Embedded, no independent server</li>
-                <li> ✓ JVM，JDK1.8 or above</li>
-                <li> ✓ VM/Container/Android</li>
-            </td> 
+            <div><strong>esProcPure Java</strong></div>
+            <div> ✓ Lightweight</div>
+            <div> ✓ Embedded, no independent server</div>
+            <div> ✓ JVM，JDK1.8 or above</div>
+            <div> ✓ VM/Container/Android</div>
         </tr>
     </table> 
 </div>
+
+---
 
 <div align="center">
     <h2>Development Efficiency Improvement</h2>
@@ -37,6 +41,8 @@
     <h3>Easy to develop and debug grid programming</h3>
     <img src="https://www.scudata.com/images/reporting/3.png" width="70%" />
 </div>
+
+---
 
 <div align="center">
     <h3>Simplify complex SQL of report</h3>
@@ -62,7 +68,11 @@ SELECT CUSTOMER, AMOUNT, SUM_AMOUNT
 | 2 | =A1.sum(amount)/2	 | =0 |
 | 3 | =A1.pselect((B1+=amount)>=A2)	| return A1.to(A3) |
 
-### More complex SQL
+---
+
+<div align="center">
+    <h3>More complex SQL</h3>
+</div>
 
 > **Report objective: To track the retention of new users for the next day on a daily basis**
 
@@ -94,45 +104,79 @@ ORDER BY all_date.login_date;
 | 2 | =A1.group(userid;fst=date(ts):fst\_login,~.(date(ts)).pos(fst+1)>0:w\_sec_login) |
 | 3 | =A2.groups(fst_login+1:dt;count(w_sec_login)/count(1):ret_rate) |
 
-
-### Enrich report formats
+---
 
 <div align="center">
-    <img src="https://www.scudata.com/images/reporting/6.png"  width="400px">
+    <h3>Enrich report formats</h3>
 </div> 
 
-![image](https://www.scudata.com/images/reporting/6-1.png)
 
-:::info
-Creating complex reports is simpler than BIRT/JasperReport
-:::
+<table style=" border:0; width:100%">
+    <tr>
+        <td style=" width:40%">
+            <img src="https://www.scudata.com/images/reporting/6.png"  >
+        </td> 
+        <td style=" width:60%">
+            <img src="https://www.scudata.com/images/reporting/6-1.png" >
+            <div align="center"><strong>Creating complex reports is simpler than BIRT/JasperReport</strong></div>
+        </td> 
+    </tr>
+</table> 
 
-## Multi Data Source Computing
+---
+ 
+<div align="center">
+    <h2>Multi Data Source Computing</h2>
+</div>
 
-### Multi data source report
+<table style=" border:0; width:100%">
+    <tr>
+        <td style=" width:40%">
+            <img src="https://www.scudata.com/images/reporting/7.png"  wdith="400px">
+        </td> 
+        <td style=" width:60%">
+            <h3>Multi data source report</h3>
+            <div> ✓ Access data sources directly through the native interface, without predefined mapping, while preserving their features</div>
+            <div> ✓ Lightweight, avoiding heavy logical data warehouses</div>
+        </td> 
+    </tr>
+</table> 
 
-| |   |
-| --- | --- |
-| ![image](https://www.scudata.com/images/reporting/7.png)  | ✓ Access data sources directly through the native interface, without predefined mapping, while preserving their features<br> ✓ Lightweight, avoiding heavy logical data warehouses|
+<div align="center">
+    <img src="https://www.scudata.com/images/reporting/7-2.png"  wdith="80%">
+</div>
+ 
+ 
+---
 
-![image](https://www.scudata.com/images/reporting/7-2.png) 
+<table style=" border:0; width:100%">
+    <tr>
+        <td style=" width:60%">
+            <h3> Application of multi source mixed computing - Real-time report</h3>
+            <div> ✓ AHistorical cold data is calculated and read from the AP database</div>
+            <div> ✓ Transaction hot data is read from the TP database in real time</div>
+            <div> ✓ Mixed computing to implement real-time report of whole dat </div>
+        </td> 
+        <td style=" width:40%">
+            <img src="https://www.scudata.com/images/reporting/8.png"  wdith="400px">
+        </td> 
+    </tr>
+</table> 
+ 
+---
 
-### Application of multi source mixed computing - Real-time report
+<div align="center">
+    <h3>Cross database migration</h3>
+    <img src="https://www.scudata.com/images/reporting/9.png"  wdith="70%">
+    <strong>One SQL statement that works across all databases, allowing migration without altering the report.</strong>
+</div>
 
-| |   |
-| --- | --- |
-| ✓ AHistorical cold data is calculated and read from the AP database<br> ✓ Transaction hot data is read from the TP database in real time<br> ✓ Mixed computing to implement real-time report of whole dat  | ![image](https://www.scudata.com/images/reporting/8.png) |
+---
 
+<div align="center">
+    <h3>Cross database migration – Conversion example</h3> 
+</div>
 
-### Cross database migration
-
-![image](https://www.scudata.com/images/reporting/9.png)
-
-:::info
-One SQL statement that works across all databases, allowing migration without altering the report.
-:::
-
-### Cross database migration – Conversion example
 
 |  | |
 | --- | --- |
@@ -145,12 +189,134 @@ One SQL statement that works across all databases, allowing migration without al
 | **POSTGRES** | SELECT EID, NAME, BIRTHDAY, ==**BIRTHDAY+interval '10 months'**== DAY10 FROM EMP| 
 | **TERADATA** | SELECT EID, NAME, BIRTHDAY, ==**ADD_MONTHS(BIRTHDAY, 10)**== DAY10 FROM EMP| 
 
-### The file data source
+---
 
-|  |  |
-| --- | --- |
-| ![image](https://www.scudata.com/images/reporting/11.png =400x) | $select * from **Orders.csv** where Client like '%bro%’ ;<br><br>$select o.OrderId,o.Client,e.Name e.Dept,e.EId from **Orders.txt** o<br>left join **Employee.txt** e on o.SellerId=e.Eid;<br><br>$select * from {file("**Orders.txt**").import@t(;":")}<br>where Amount>=100 and Client like 'bro' or OrderDate is null;<br><br>$select * from **Orders.xlsx**<br>where Amount>=100 and Client like 'bro' or OrderDate is null<br><br>$select * from {json(file("**data.json**").read())}<br>where Amount>=100 and Client like 'bro' or OrderDate is null<br><br>$select * from { httpfile("**http://127.0.0.1:6868/Orders.csv**").import@tc() }<br>where Amount>=100 and Client like 'bro' or OrderDate is null|
+<div align="center">
+    <h3>The file data source</h3> 
+</div>
 
-
-
+<table style=" border:0; width:100%">
+    <tr>
+        <td style=" width:50%">
+            <img src="https://www.scudata.com/images/reporting/11.png"  >
+        </td> 
+        <td style=" width:50%">
+            <img src="https://www.scudata.com/images/reporting/11-1.png" >
+        </td> 
+    </tr>
+</table> 
  
+---
+
+<div align="center">
+    <h2>Architecture Optimization</h2> 
+</div>
+
+
+
+<table style=" border:0; width:100%">
+    <tr>
+        <td style=" width:40%">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/12.png"  wdith="400px">
+        </td> 
+        <td style=" width:60%">
+            <h3>Report microservices</h3>
+            <div> ✓ "Report data sources are delivered as microservices, simplifying extension and migration</div>
+            <div> ✓ esProc scripts are interpreted, enabling hot swapping by default</div>
+            <div> ✓ Adapt to the ever-changing reporting business.</div>
+        </td> 
+    </tr>
+</table> 
+
+---
+
+<table style=" border:0; width:100%">
+    <tr>
+        <td style=" width:40%">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/13.png"  wdith="400px">
+        </td> 
+        <td style=" width:60%">
+            <h3>Replace stored procedures</h3>
+            <div> ✓ Move stored procedures outside the database, making them independent and easily migratable</div>
+            <div> ✓ Reduce coupling between applications</div>
+            <div> ✓ No need for compile privileges on stored procedures, enhancing security and reliability</div>
+        </td> 
+    </tr>
+</table> 
+
+---
+
+<table style=" border:0; width:100%">
+    <tr>
+        <td style=" width:40%">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/14.png"  wdith="400px">
+        </td> 
+        <td style=" width:60%">
+            <h3>Eliminate intermediate tables in the database</h3>
+            <div> ✓ Move intermediate tables to files for storage and processing, easing the database load</div>
+            <div> ✓ The tree-structured file system simplifies management and reduces coupling between applications</div>
+        </td> 
+    </tr>
+</table> 
+
+---
+
+<div align="center">
+    <h2>Performance Boosting</h2> 
+</div>
+
+<table style=" border:0; width:100%">
+    <tr>
+        <td style=" width:50%">
+            <h3>Multi threaded parallel data retrieval</h3>
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/15.png"  >
+            <strong>Multi threaded parallel data retrieval, compatible with both homogeneous and heterogeneous databases, boosts query performance</strong>
+        </td> 
+        <td style=" width:50%">
+            <div>Single table parallel data retrieval:</div>
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/15-1.png"  >
+            <div>Parallel data retrieval from multiple tables (databases):</div>
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/15-2.png"  >
+            
+        </td> 
+    </tr>
+</table> 
+
+---
+
+<div align="center">
+    <h3>Simple Big Data and Parallel Computing</h3>
+    <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/16.png"  >
+    <strong>An option to enable parallelism can significantly enhance computing performance</strong>
+</div>
+
+---
+
+<table style=" border:0; width:100%">
+    <tr>
+        <td style=" width:40%">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/17.png"  wdith="400px">
+        </td> 
+        <td style=" width:60%">
+            <h3>Local file data cache</h3>
+            <div> ✓ Faster file system IO</div>
+            <div> ✓ Binary format does not require parsing</div>
+            <div> ✓ High performance support: compression, columnar storage, indexing …</div>
+        </td> 
+    </tr>
+</table> 
+
+---
+
+<div align="center">
+    <h3>High performance algorithms</h3>
+    <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/18.png"  >
+    <strong>Improve the performance of report computation</strong>
+</div>
+
+---
+
+# Resource
+
+- [Download esProc SPL](https://www.scudata.com/download-esproc)
+- [Community - c.scudata.com](https://c.scudata.com/)
