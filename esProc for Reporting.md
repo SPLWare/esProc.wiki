@@ -106,7 +106,11 @@ ORDER BY all_date.login_date;
 
 ### Enrich report formats
 
-![image](https://www.scudata.com/images/reporting/6.png 400x){:.center-image}
+<div align="center">
+    <img src="https://www.scudata.com/images/reporting/6.png"  width="400px">
+</div>
+
+![image](https://www.scudata.com/images/reporting/6.png =400x){:.center-image}
 
 ![image](https://www.scudata.com/images/reporting/6-1.png)
 
