@@ -21,8 +21,8 @@
 
 <table style=" border:0; ">
     <tr>
-        <td style=" width:50%; ">
-            <img src="https://www.scudata.com/images/reporting/2.png"  />
+        <td>
+            <img src="https://www.scudata.com/images/reporting/2.png" width="400px" />
         </td> 
         <td>
         <h5>esProcPure Java </h5>
