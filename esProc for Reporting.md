@@ -1,49 +1,40 @@
 ![image](https://www.scudata.com/images/reporting/0.png)
 
-<div style=" background: #3276e1; color: #fff; padding:20px; text-align:center; font-size:24px; font-weight:bold; ">
-    <h2 style=" border-bottom:0;">esProc Reporting Solution</h2>
+<div align="center">
+    <h2>esProc Reporting Solution</h2>
 </div>
 
 <div align="center">
     <h3> Technical Architecture</h3>
-</div>
-
-<div align="center">
     <img src="https://www.scudata.com/images/reporting/1.png" width="70%" />
 </div>
 
---- 
-
-<div style="text-align: center;">
+<div align="center">
     <h3>Seamless integration with reporting tools/Java applications</h3>
+    
+    <table style=" border:0; width:100%">
+        <tr>
+            <td>
+                <img src="https://www.scudata.com/images/reporting/2.png" width="400px" />
+            </td> 
+            <td>
+            <h5>esProcPure Java </h5>
+            <ul>
+                <li> ✓ Lightweight</li>
+                <li> ✓ Embedded, no independent server</li>
+                <li> ✓ JVM，JDK1.8 or above</li>
+                <li> ✓ VM/Container/Android</li>
+            </td> 
+        </tr>
+    </table> 
 </div>
 
-
-<table style=" border:0; width:100%">
-    <tr>
-        <td>
-            <img src="https://www.scudata.com/images/reporting/2.png" width="400px" />
-        </td> 
-        <td>
-        <h5>esProcPure Java </h5>
-        <ul>
-            <li> ✓ Lightweight</li>
-            <li> ✓ Embedded, no independent server</li>
-            <li> ✓ JVM，JDK1.8 or above</li>
-            <li> ✓ VM/Container/Android</li>
-        </td> 
-    </tr>
-</table> 
-
-<div style=" background: #3276e1; color: #fff; padding:20px; text-align:center; font-size:24px; font-weight:bold; ">
-    <h2 style=" border-bottom:0;">Development Efficiency Improvement</h2>
+<div align="center">
+    <h2>Development Efficiency Improvement</h2>
 </div>
  
 <div align="center">
     <h3>Easy to develop and debug grid programming</h3>
-</div>
-
-<div align="center">
     <img src="https://www.scudata.com/images/reporting/3.png" width="70%" />
 </div>
 
