@@ -81,9 +81,7 @@ max_rise_df = pd.DataFrame(list(max_increase_days.items()), columns=['CODE', 'ma
 | 2 | =T(A1).sort(DT) |
 | 3 | =A2.group(CODE;\~.group@i(CL< CL[-1]).max(~.len()):max_increase_days) |
 
-:::info
-Especially skilled at complex scenarios such as order-related operations, sliding windows, and cross-row computations, much simpler than SQL or Python
-:::
+**Especially skilled at complex scenarios such as order-related operations, sliding windows, and cross-row computations, much simpler than SQL or Python**
 
 
 [What to use for data analysis programming: SPL,Python or SPL?](https://www.scudata.com/langding-page-scientist/)

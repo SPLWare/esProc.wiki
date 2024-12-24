@@ -132,7 +132,7 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:40%">
-            <img src="https://www.scudata.com/images/reporting/7.png"  wdith="400px">
+            <img src="https://www.scudata.com/images/reporting/7.png"  width="400px">
         </td> 
         <td style=" width:60%">
             <h3>Multi data source report</h3>
@@ -143,7 +143,7 @@ ORDER BY all_date.login_date;
 </table> 
 
 <div align="center">
-    <img src="https://www.scudata.com/images/reporting/7-2.png"  wdith="80%">
+    <img src="https://www.scudata.com/images/reporting/7-2.png"  width="80%">
 </div>
  
  
@@ -158,7 +158,7 @@ ORDER BY all_date.login_date;
             <div> ✓ Mixed computing to implement real-time report of whole dat </div>
         </td> 
         <td style=" width:40%">
-            <img src="https://www.scudata.com/images/reporting/8.png"  wdith="400px">
+            <img src="https://www.scudata.com/images/reporting/8.png"  width="400px">
         </td> 
     </tr>
 </table> 
@@ -167,7 +167,7 @@ ORDER BY all_date.login_date;
 
 <div align="center">
     <h3>Cross database migration</h3>
-    <img src="https://www.scudata.com/images/reporting/9.png"  wdith="70%">
+    <img src="https://www.scudata.com/images/reporting/9.png"  width="70%">
     <strong>One SQL statement that works across all databases, allowing migration without altering the report.</strong>
 </div>
 
@@ -180,14 +180,14 @@ ORDER BY all_date.login_date;
 
 |  | |
 | --- | --- |
-| **SQL** | SELECT EID, NAME, BIRTHDAY, ==**ADDMONTHS(BIRTHDAY,10)**== DAY10 FROM EMP |
+| **SQL** | SELECT EID, NAME, BIRTHDAY, **ADDMONTHS(BIRTHDAY,10)** DAY10 FROM EMP |
 | | **⇩ esProc conversion ⇩** | 
-| **ORACLE** | SELECT EID, NAME, BIRTHDAY, ==**BIRTHDAY+NUMTOYMINTERVAL(10,'MONTH')**== DAY10 FROM EMP| 
-| **SQLSVR** | SELECT EID, NAME, BIRTHDAY, ==**DATEADD(MM,10,BIRTHDAY)**== DAY10 FROM EMP| 
-| **DB2** | SELECT EID, NAME, BIRTHDAY, ==**BIRTHDAY+10 MONTHS**== DAY10 FROM EMP| 
-| **MYSQL** | SELECT EID, NAME, BIRTHDAY, ==**BIRTHDAY+INTERVAL 10 MONTH**== DAY10 FROM EMP| 
-| **POSTGRES** | SELECT EID, NAME, BIRTHDAY, ==**BIRTHDAY+interval '10 months'**== DAY10 FROM EMP| 
-| **TERADATA** | SELECT EID, NAME, BIRTHDAY, ==**ADD_MONTHS(BIRTHDAY, 10)**== DAY10 FROM EMP| 
+| **ORACLE** | SELECT EID, NAME, BIRTHDAY, **BIRTHDAY+NUMTOYMINTERVAL(10,'MONTH')** DAY10 FROM EMP| 
+| **SQLSVR** | SELECT EID, NAME, BIRTHDAY, **DATEADD(MM,10,BIRTHDAY)** DAY10 FROM EMP| 
+| **DB2** | SELECT EID, NAME, BIRTHDAY, **BIRTHDAY+10 MONTHS** DAY10 FROM EMP| 
+| **MYSQL** | SELECT EID, NAME, BIRTHDAY, **BIRTHDAY+INTERVAL 10 MONTH** DAY10 FROM EMP| 
+| **POSTGRES** | SELECT EID, NAME, BIRTHDAY, **BIRTHDAY+interval '10 months'** DAY10 FROM EMP| 
+| **TERADATA** | SELECT EID, NAME, BIRTHDAY, **ADD_MONTHS(BIRTHDAY, 10)** DAY10 FROM EMP| 
 
 ---
 
@@ -198,7 +198,7 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:50%">
-            <img src="https://www.scudata.com/images/reporting/11.png"  >
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/11.png"  width="400">
         </td> 
         <td style=" width:50%">
             <img src="https://www.scudata.com/images/reporting/11-1.png" >
@@ -217,7 +217,7 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:40%">
-            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/12.png"  wdith="400px">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/12.png"  width="400">
         </td> 
         <td style=" width:60%">
             <h3>Report microservices</h3>
@@ -233,7 +233,7 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:40%">
-            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/13.png"  wdith="400px">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/13.png"  width="400">
         </td> 
         <td style=" width:60%">
             <h3>Replace stored procedures</h3>
@@ -249,7 +249,7 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:40%">
-            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/14.png"  wdith="400px">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/14.png"  width="400">
         </td> 
         <td style=" width:60%">
             <h3>Eliminate intermediate tables in the database</h3>
@@ -269,7 +269,7 @@ ORDER BY all_date.login_date;
     <tr>
         <td style=" width:50%">
             <h3>Multi threaded parallel data retrieval</h3>
-            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/15.png"  >
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/15.png"  width="400">
             <strong>Multi threaded parallel data retrieval, compatible with both homogeneous and heterogeneous databases, boosts query performance</strong>
         </td> 
         <td style=" width:50%">
@@ -277,7 +277,6 @@ ORDER BY all_date.login_date;
             <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/15-1.png"  >
             <div>Parallel data retrieval from multiple tables (databases):</div>
             <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/15-2.png"  >
-            
         </td> 
     </tr>
 </table> 
@@ -295,7 +294,7 @@ ORDER BY all_date.login_date;
 <table style=" border:0; width:100%">
     <tr>
         <td style=" width:40%">
-            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/17.png"  wdith="400px">
+            <img src="https://www.scudata.com/wp-content/themes/scudata-en/images/Langding-Page-esProc-for-Reporting/17.png"  width="400px">
         </td> 
         <td style=" width:60%">
             <h3>Local file data cache</h3>
