@@ -510,9 +510,9 @@ There is also a real-world e-commerce funnel analysis case:
 | 2 | =file("event.ctx").open() |
 | 3 | =A2.cursor(id,etime,etype;etime>=end_date-14 && etime<end_date && A1.contain(etype) ) |
 | 4 | =A3.group(uid) |
-| 5 | =A4.(~.sort(etime)).new(~.select@1(etype==A1(1)):first,~:all).select(first) |
-| 6 | =A5.(A1.(t=if(#\==1,t1=first.etime,if(t,all.select@1(etype\==A1.~ && etime>t && etime<t1+7).etime, null)))) |
-| 7 | =A6.groups(;count(~(1)):step1,count(~(2)):step2,count(~(3)):step3) |
+| 5 | =A4.(\~.sort(etime)).new(\~.select@1(etype==A1(1)):first,\~:all).select(first) |
+| 6 | =A5.(A1.(t=if(#\=\=1,t1=first.etime,if(t,all.select@1(etype\=\=A1.~ && etime>t && etime<t1+7).etime, null)))) |
+| 7 | =A6.groups(;count(\~(1)):step1,count(\~(2)):step2,count(\~(3)):step3) |
 
 
 SPL not only has simple code, but the program is more versatile and can handle any step of funnel analysis. All of them are benefits brought by the low code feature.
