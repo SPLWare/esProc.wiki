@@ -71,10 +71,10 @@ Then we can start piecing together the results, creating a sequence that include
 | 10 | =A1.new(Name,B1.find(ID).Absenteeism:Absenteeism,C1.find(ID).Performance:Performance,BasePay,AccountNo,BasePay*(1-Absenteeism+Performance):SalaryPayable ) |||
 | 11 | >A10.run(ts=SalaryPayable-2000, tr=A9.segp@r(Salary,ts), SalaryPayable= round(SalaryPayable -(ts*tr.TaxRate/100-tr.TRF),2)) |||
 | 12 | =a=["RAQSOFT INCORPORATION"] ||  |
-| 13 | >a|=("TOAM="/round(A10.sum(SalaryPayable),2)) |||
-| 14 | >a|=("COUT="/A10.count()) |||
-| 15 | >a|="---------------------------------------" |||
-| 16 | >A10.run(a|=(AccountNo/"|"/SalaryPayable/"|"/Name)) |||
+| 13 | >a\|=("TOAM="/round(A10.sum(SalaryPayable),2)) |||
+| 14 | >a\|=("COUT="/A10.count()) |||
+| 15 | >a\|="---------------------------------------" |||
+| 16 | >A10.run(a\|=(AccountNo/"\|"/SalaryPayable/"\|"/Name)) |||
 | 17 | =a |  |  |
 
 <a href="https://try.esproc.com/splx?4fe" target="_blank">https://try.esproc.com/splx?4fe</a>
