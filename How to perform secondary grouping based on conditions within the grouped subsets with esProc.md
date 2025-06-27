@@ -32,7 +32,7 @@ A2： Use the group function to group by the first two fields, but do not aggreg
 
 
 ![Picture1png](https://img.scudata.com.cn/file/2025/04/b9cfca8be04e499d9ef506533208d997_Picture1.png)
-A3：(if(~.icount(DATE)==\~.count(), [\~], \~.group(CUST))), process each group of data, and if the dates in this group are not duplicated, return the current group, such as the first group; Otherwise, continue grouping the current group by CUST and return each group, which is the sets of a set, such as the fifth group. ~ indicates the current group. The function icount is used to count the number of unique members. The count function is used to count the number of members. [] is a set symbol, because ~ itself is a set, [~] is a set of sets. This processing can make the data structure consistent and facilitate unified processing. The figure shows the first and fifth groups.
+A3：(if(\~.icount(DATE)==\~.count(), [\~], \~.group(CUST))), process each group of data, and if the dates in this group are not duplicated, return the current group, such as the first group; Otherwise, continue grouping the current group by CUST and return each group, which is the sets of a set, such as the fifth group. \~ indicates the current group. The function icount is used to count the number of unique members. The count function is used to count the number of members. [] is a set symbol, because \~ itself is a set, [\~] is a set of sets. This processing can make the data structure consistent and facilitate unified processing. The figure shows the first and fifth groups.
 
 
 ![Picture2png](https://img.scudata.com.cn/file/2025/04/b3b6e88a6cba4b44be21da90bc1591d6_Picture2.png)
